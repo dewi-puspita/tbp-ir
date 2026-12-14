@@ -1,0 +1,24 @@
+{
+  "random_state": 42,
+  "stratified_by": [
+    "Sentiment",
+    "Emotion",
+    "domain"
+  ],
+  "split_sizes": {
+    "test": 100,
+    "validation": 60,
+    "train": 300
+  },
+  "total_sampled": 460,
+  "near_duplicate_threshold": 0.9,
+  "cross_split_near_duplicates_remaining": 0,
+  "cross_split_near_duplicate_details": [],
+  "sha256": {
+    "source_annotated": "2d518dcfe8ae96e476ad1164086c3c8f8adebc711831e62b0363bf8e3b820a11",
+    "train": "ce5f971fc92f466ce305d9b88508f0e90b7322d3ed39fd065ab72ac46f55d118",
+    "validation": "3fd505201d625cabbf8a1bcfce9bd7f0c4642a0f15fa44e2266d134f71ba417f",
+    "test": "1112411eac355b1864099351445ee88f458ea83a5850e0dc05ac4cee0922f220",
+    "sampling_report": "05ec6fda653cc86662cff26a24607b075a568133e64752484d30cb16c8843742"
+  }
+}

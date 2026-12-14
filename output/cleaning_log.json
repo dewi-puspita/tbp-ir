@@ -1,0 +1,463 @@
+{
+  "mode": "clean",
+  "input_file": "dataset/raw/Multilabel Sentiment and Emotion Dataset from Indonesian Mobile Application Review.csv",
+  "output_file": "dataset/processed/cleaned_dataset.csv",
+  "summary": {
+    "initial_rows": 21696,
+    "final_rows": 21514,
+    "total_rows_removed": 182
+  },
+  "step_1_column_shift_repair": {
+    "candidate_rows_checked": 5,
+    "repaired_count": 5,
+    "details": [
+      {
+        "row_index": 950,
+        "had_unnamed": true,
+        "repaired": true,
+        "repair_method": "tab_rsplit",
+        "non_null_values": [
+          "Geme nya sesat gabisa download aneh udah embe 1,78gb ngga bisa?????????????????!?????!!??????????.?!!!!!??!!!!!????!!!!??!!?????!!??!!????",
+          "!!??!!??!!!!??!!??!!!!??",
+          "!!!!!!!!!!???????????????????////////??????????????!!?????!!!!????????????????!!!!????????!!!!!!!!????????????????????????!!!!?????????????????aneh geme\tNegative\tAnger"
+        ]
+      },
+      {
+        "row_index": 1119,
+        "had_unnamed": true,
+        "repaired": true,
+        "repair_method": "tab_rsplit",
+        "non_null_values": [
+          "Itu ndak bisa itu ndak bisa sampai jangan main game ini tidak bisa oke ngetik kalau main kalau ini anu nanti tak pukul  Eusogwkagsblscahks Dr rhrjlehdkekshkd ih dhkdjdokdhrkr pick lwlw oh wjkejejaauwiw  6328-3(3--+-\":-\"--",
+          "$",
+          "(+($83+3-4",
+          "4.0",
+          "2++$",
+          "$",
+          "$ dnbdbenshs be kdhdjdjdhsjsbshkesbsjenevsnenehsbdbs\tNegative\tAnger"
+        ]
+      },
+      {
+        "row_index": 5128,
+        "had_unnamed": true,
+        "repaired": true,
+        "repair_method": "tab_rsplit",
+        "non_null_values": [
+          "Bisa buat belajar mantap sekali pokoknya _______________-----------------------------//////////////////$$__$$$$$$$$$$''''''''\"\"\"\"\"\"\"*********::::",
+          "=°€^=™=°¥=°=™®\tPositive\tHappy"
+        ]
+      },
+      {
+        "row_index": 11316,
+        "had_unnamed": true,
+        "repaired": true,
+        "repair_method": "tab_rsplit",
+        "non_null_values": [
+          "Coba dulu, klo mntaf kutambh bontangny",
+          "-",
+          "())(3\tNeutral\tNeutral"
+        ]
+      },
+      {
+        "row_index": 12958,
+        "had_unnamed": true,
+        "repaired": true,
+        "repair_method": "tab_rsplit",
+        "non_null_values": [
+          "Klo boleh saran utk update slanjutny perbarui bus-bus lama, sperti nakula shd",
+          " bimasena sdd. Fitur geser posisi kamera sopir, jdi tidak hanya di rotasi agar pas mode kamera supir lebih nyaman. Fitur mematikan traffic, jadi tidak ada kendaraan traffic, trs kendaraan traffic bisa mundur, thanks\tNeutral\tNeutral"
+        ]
+      }
+    ]
+  },
+  "step_2_missing_labels_or_empty_text": {
+    "rows_removed": 27,
+    "sample_removed": [
+      {
+        "content": "Gem nya jelek jadinya aku tidak kasi bintang sama sekali!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!!/!/\")=)=",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Apk bagus ni V",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Aplikasi yang bagus dan membantu. Tolong, aplikasinya diperbaharui secara terus-menerus. Perbanyak kosa kata, frasa, sinonim, antonim, dan jika memungkinkan",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Assalamualaikum wr.wb..alhamdulillah  makin keren,tapi kalo bisa pengaturan di sensitif setir,visual,dan lainnya bisa kesave kayak yg sebelumnya jadi waktu mau main gak harus setting²lagi.mungkin itu aja saran saya",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Bagus banget!!!!!!!!!! Seru banget mainnya kalian wajib download!! Apalagi ada backsound gamelan Jawa beh mantep, tpi tiap naik level psti susah aku aja stuck dilevel 3",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Bagus. Tapi, ada beberapa kata yang masih belum dimasukkan ke dalam lema",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Gem terseru yang pernah gue main !!¡!!!!!",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Kalo semuanya si udah bagus dari grafiknya dan udah banyak daerah daerahnya tapi nanti kalau update tolong tambahin Sulawesi dan Kalimantan supaya tambah seru bukan bus simulator Indonesia kalo ngak full map nya itu aja dari saya",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Overall aku suka dgn game nya, grafisnya bagus bgt top deh pokoknya dan fitur yg menyenangkan. Saran dari aku, mungkin bisa hilangkan saja batas sopir jalan jalan keluar bis biar player bisa menjelajah di area wisata",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      },
+      {
+        "content": "Sangat bagus, dan terbagus. Dan memang seharusnya menjadi yang terbagus. Karena resmi oleh Kemendikbud. Terlebih dalam pencarian kata yang --menurut saya-- tak tertandingi oleh aplikasi lain. Namun sedikit saran dari saya",
+        "Sentiment": "<MISSING>",
+        "Emotion": "<MISSING>"
+      }
+    ]
+  },
+  "step_3_label_normalization": {
+    "raw_sentiment_counts_before_norm": {
+      "Negative": 7641,
+      "Neutral": 7441,
+      "Positive": 6509,
+      "Negative ": 71,
+      "negative": 6,
+      " Positive": 1
+    },
+    "invalid_label_rows_removed": 0,
+    "sample_invalid_removed": []
+  },
+  "step_4_duplicates": {
+    "exact_duplicates_removed": 86,
+    "conflicting_content_groups": 11,
+    "conflicting_rows_before_recovery": 22,
+    "resolved_groups_recovered": 9,
+    "dropped_conflict_groups": 2,
+    "net_conflicting_rows_removed": 13,
+    "conflict_details": [
+      {
+        "content": "Bagus tapi kurang lengkap",
+        "original_labels": [
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          },
+          {
+            "Sentiment": "Negative",
+            "Emotion": "Sad"
+          }
+        ],
+        "action": "resolved_to_Neutral/Neutral"
+      },
+      {
+        "content": "Kapan update",
+        "original_labels": [
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          },
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          }
+        ],
+        "action": "resolved_to_Neutral/Neutral"
+      },
+      {
+        "content": "Okayy",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "resolved_to_Neutral/Neutral"
+      },
+      {
+        "content": "Omagon",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "dropped"
+      },
+      {
+        "content": "Semoga dapat jodoh",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "dropped"
+      },
+      {
+        "content": "Siip",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "resolved_to_Positive/Happy"
+      },
+      {
+        "content": "Siipp",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "resolved_to_Positive/Happy"
+      },
+      {
+        "content": "nguras paketan",
+        "original_labels": [
+          {
+            "Sentiment": "Negative",
+            "Emotion": "Anger"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "resolved_to_Negative/Anger"
+      },
+      {
+        "content": "nicee",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "resolved_to_Positive/Happy"
+      },
+      {
+        "content": "saya suka",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Love"
+          }
+        ],
+        "action": "resolved_to_Positive/Love"
+      },
+      {
+        "content": "top",
+        "original_labels": [
+          {
+            "Sentiment": "Positive",
+            "Emotion": "Happy"
+          },
+          {
+            "Sentiment": "Neutral",
+            "Emotion": "Neutral"
+          }
+        ],
+        "action": "resolved_to_Positive/Happy"
+      }
+    ]
+  },
+  "step_5_text_anomalies": {
+    "min_char_length_threshold": 3,
+    "whitelisted_short_tokens": [
+      "0k",
+      "ew",
+      "gg",
+      "ok"
+    ],
+    "rows_removed": 56,
+    "sample_removed": [
+      {
+        "content": "Gj",
+        "Sentiment": "Negative",
+        "Emotion": "Anger"
+      },
+      {
+        "content": "ᥬ᭄ ᥬ᭄",
+        "Sentiment": "Positive",
+        "Emotion": "Happy"
+      },
+      {
+        "content": "&  .",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": ",,",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "-(\\/)-",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "..",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "//",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "++",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "©®®©",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "1",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "8m",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "aa",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "(‿)",
+        "Sentiment": "Negative",
+        "Emotion": "Sad"
+      },
+      {
+        "content": "B",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "B1",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "Bu",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "C+",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "cb",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "Fk",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      },
+      {
+        "content": "G",
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral"
+      }
+    ]
+  },
+  "final_distributions": {
+    "sentiment": {
+      "Negative": 7712,
+      "Neutral": 7363,
+      "Positive": 6439
+    },
+    "emotion": {
+      "Neutral": 7363,
+      "Happy": 6247,
+      "Sad": 3747,
+      "Anger": 2694,
+      "Fear": 1271,
+      "Love": 192
+    },
+    "sentiment_emotion_pairs": [
+      {
+        "Sentiment": "Neutral",
+        "Emotion": "Neutral",
+        "count": 7363
+      },
+      {
+        "Sentiment": "Positive",
+        "Emotion": "Happy",
+        "count": 6247
+      },
+      {
+        "Sentiment": "Negative",
+        "Emotion": "Sad",
+        "count": 3747
+      },
+      {
+        "Sentiment": "Negative",
+        "Emotion": "Anger",
+        "count": 2694
+      },
+      {
+        "Sentiment": "Negative",
+        "Emotion": "Fear",
+        "count": 1271
+      },
+      {
+        "Sentiment": "Positive",
+        "Emotion": "Love",
+        "count": 192
+      }
+    ]
+  }
+}

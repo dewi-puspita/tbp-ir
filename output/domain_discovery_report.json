@@ -1,0 +1,1275 @@
+{
+  "input_file": "dataset/processed/cleaned_dataset.csv",
+  "total_rows": 21514,
+  "n_clusters": 12,
+  "top_unigrams": [
+    {
+      "term": "game",
+      "count": 2862
+    },
+    {
+      "term": "indonesia",
+      "count": 1097
+    },
+    {
+      "term": "suka",
+      "count": 1081
+    },
+    {
+      "term": "berita",
+      "count": 1034
+    },
+    {
+      "term": "membantu",
+      "count": 947
+    },
+    {
+      "term": "bus",
+      "count": 946
+    },
+    {
+      "term": "perbaiki",
+      "count": 905
+    },
+    {
+      "term": "main",
+      "count": 901
+    },
+    {
+      "term": "map",
+      "count": 844
+    },
+    {
+      "term": "semoga",
+      "count": 824
+    },
+    {
+      "term": "transfer",
+      "count": 815
+    },
+    {
+      "term": "oy",
+      "count": 748
+    },
+    {
+      "term": "kata",
+      "count": 707
+    },
+    {
+      "term": "tambah",
+      "count": 680
+    },
+    {
+      "term": "fitur",
+      "count": 679
+    },
+    {
+      "term": "lain",
+      "count": 669
+    },
+    {
+      "term": "cepat",
+      "count": 667
+    },
+    {
+      "term": "uang",
+      "count": 644
+    },
+    {
+      "term": "chat",
+      "count": 620
+    },
+    {
+      "term": "bank",
+      "count": 612
+    },
+    {
+      "term": "tambahin",
+      "count": 603
+    },
+    {
+      "term": "transaksi",
+      "count": 603
+    },
+    {
+      "term": "klo",
+      "count": 599
+    },
+    {
+      "term": "terima",
+      "count": 547
+    },
+    {
+      "term": "jalan",
+      "count": 545
+    },
+    {
+      "term": "gamenya",
+      "count": 543
+    },
+    {
+      "term": "terimakasih",
+      "count": 512
+    },
+    {
+      "term": "pulsa",
+      "count": 507
+    },
+    {
+      "term": "mudah",
+      "count": 500
+    },
+    {
+      "term": "orang",
+      "count": 499
+    },
+    {
+      "term": "kan",
+      "count": 494
+    },
+    {
+      "term": "makin",
+      "count": 490
+    },
+    {
+      "term": "aplikasinya",
+      "count": 470
+    },
+    {
+      "term": "mode",
+      "count": 468
+    },
+    {
+      "term": "kali",
+      "count": 464
+    },
+    {
+      "term": "beritanya",
+      "count": 460
+    },
+    {
+      "term": "saran",
+      "count": 459
+    },
+    {
+      "term": "sendiri",
+      "count": 456
+    },
+    {
+      "term": "diperbaiki",
+      "count": 431
+    },
+    {
+      "term": "setelah",
+      "count": 407
+    },
+    {
+      "term": "kota",
+      "count": 399
+    },
+    {
+      "term": "mod",
+      "count": 395
+    },
+    {
+      "term": "satu",
+      "count": 390
+    },
+    {
+      "term": "langsung",
+      "count": 384
+    },
+    {
+      "term": "tiba",
+      "count": 375
+    },
+    {
+      "term": "sampai",
+      "count": 375
+    },
+    {
+      "term": "developer",
+      "count": 357
+    },
+    {
+      "term": "grafik",
+      "count": 354
+    },
+    {
+      "term": "tambahkan",
+      "count": 337
+    },
+    {
+      "term": "masa",
+      "count": 333
+    }
+  ],
+  "top_bigrams": [
+    {
+      "term": "tiba tiba",
+      "count": 150
+    },
+    {
+      "term": "bus simulator",
+      "count": 142
+    },
+    {
+      "term": "bahasa indonesia",
+      "count": 141
+    },
+    {
+      "term": "suka game",
+      "count": 119
+    },
+    {
+      "term": "main bareng",
+      "count": 118
+    },
+    {
+      "term": "antar bank",
+      "count": 107
+    },
+    {
+      "term": "main game",
+      "count": 98
+    },
+    {
+      "term": "kirim uang",
+      "count": 87
+    },
+    {
+      "term": "anak bangsa",
+      "count": 82
+    },
+    {
+      "term": "kata kata",
+      "count": 78
+    },
+    {
+      "term": "luar biasa",
+      "count": 77
+    },
+    {
+      "term": "transfer antar",
+      "count": 74
+    },
+    {
+      "term": "mode pariwisata",
+      "count": 73
+    },
+    {
+      "term": "simulator indonesia",
+      "count": 64
+    },
+    {
+      "term": "tambahkan fitur",
+      "count": 62
+    },
+    {
+      "term": "tambahin fitur",
+      "count": 61
+    },
+    {
+      "term": "game game",
+      "count": 59
+    },
+    {
+      "term": "semoga kedepannya",
+      "count": 59
+    },
+    {
+      "term": "game indonesia",
+      "count": 58
+    },
+    {
+      "term": "transfer bank",
+      "count": 56
+    },
+    {
+      "term": "pinggir jalan",
+      "count": 56
+    },
+    {
+      "term": "redeem pulsa",
+      "count": 55
+    },
+    {
+      "term": "virtual account",
+      "count": 55
+    },
+    {
+      "term": "pengiriman uang",
+      "count": 55
+    },
+    {
+      "term": "game bus",
+      "count": 53
+    },
+    {
+      "term": "redem pulsa",
+      "count": 51
+    },
+    {
+      "term": "ganti map",
+      "count": 51
+    },
+    {
+      "term": "biaya transfer",
+      "count": 50
+    },
+    {
+      "term": "mode mabar",
+      "count": 49
+    },
+    {
+      "term": "berita akurat",
+      "count": 49
+    },
+    {
+      "term": "karya anak",
+      "count": 48
+    },
+    {
+      "term": "mode narik",
+      "count": 47
+    },
+    {
+      "term": "game suka",
+      "count": 47
+    },
+    {
+      "term": "force close",
+      "count": 46
+    },
+    {
+      "term": "pejalan kaki",
+      "count": 46
+    },
+    {
+      "term": "patah patah",
+      "count": 45
+    },
+    {
+      "term": "kendaraan lain",
+      "count": 45
+    },
+    {
+      "term": "lampu merah",
+      "count": 44
+    },
+    {
+      "term": "game grafik",
+      "count": 44
+    },
+    {
+      "term": "kode unik",
+      "count": 44
+    }
+  ],
+  "clusters": [
+    {
+      "cluster_id": 1,
+      "row_count": 21374,
+      "percentage": 99.35,
+      "top_terms": [
+        {
+          "term": "game",
+          "weight": 0.0231
+        },
+        {
+          "term": "suka",
+          "weight": 0.0137
+        },
+        {
+          "term": "berita",
+          "weight": 0.0129
+        },
+        {
+          "term": "indonesia",
+          "weight": 0.0106
+        },
+        {
+          "term": "membantu",
+          "weight": 0.0105
+        },
+        {
+          "term": "beritanya",
+          "weight": 0.0092
+        },
+        {
+          "term": "tambah",
+          "weight": 0.0088
+        },
+        {
+          "term": "cepat",
+          "weight": 0.0086
+        },
+        {
+          "term": "semoga",
+          "weight": 0.008
+        },
+        {
+          "term": "main",
+          "weight": 0.0079
+        },
+        {
+          "term": "perbaiki",
+          "weight": 0.0078
+        },
+        {
+          "term": "aplikasinya",
+          "weight": 0.0075
+        },
+        {
+          "term": "chat",
+          "weight": 0.0075
+        },
+        {
+          "term": "gamenya",
+          "weight": 0.0072
+        },
+        {
+          "term": "kata",
+          "weight": 0.0067
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_05097",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Bguss bngett"
+        },
+        {
+          "content_id": "C_12063",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "hapua"
+        },
+        {
+          "content_id": "C_10209",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "banget"
+        },
+        {
+          "content_id": "C_06584",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Mantap saja"
+        },
+        {
+          "content_id": "C_01769",
+          "Sentiment": "Negative",
+          "Emotion": "Anger",
+          "content": "Sangad tidag recomendet"
+        }
+      ]
+    },
+    {
+      "cluster_id": 10,
+      "row_count": 102,
+      "percentage": 0.47,
+      "top_terms": [
+        {
+          "term": "info",
+          "weight": 0.7871
+        },
+        {
+          "term": "membantu",
+          "weight": 0.5547
+        },
+        {
+          "term": "kapan",
+          "weight": 0.0006
+        },
+        {
+          "term": "good",
+          "weight": 0.0006
+        },
+        {
+          "term": "terupdate",
+          "weight": 0.0006
+        },
+        {
+          "term": "bermanfaat",
+          "weight": 0.0004
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_13560",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Membantu info trrkini"
+        },
+        {
+          "content_id": "C_18340",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Info update Saya kasi bintang 2 dulu Kalo udah update saya kasi bintang 5"
+        },
+        {
+          "content_id": "C_12173",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Info update"
+        },
+        {
+          "content_id": "C_04771",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "bagus, info & berita update.."
+        },
+        {
+          "content_id": "C_05775",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Good info"
+        }
+      ]
+    },
+    {
+      "cluster_id": 7,
+      "row_count": 11,
+      "percentage": 0.05,
+      "top_terms": [
+        {
+          "term": "pelajar",
+          "weight": 0.767
+        },
+        {
+          "term": "cocok",
+          "weight": 0.6396
+        },
+        {
+          "term": "tambah",
+          "weight": 0.0011
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_04015",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Aplikasi yg bagus,, cocok untuk pelajar"
+        },
+        {
+          "content_id": "C_07203",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Sangat bagus dan cocok banget buat pelajar dan umum"
+        },
+        {
+          "content_id": "C_10106",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Bagus untuk membantu pelajar"
+        },
+        {
+          "content_id": "C_04358",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Bagus banget kalahma dari cocok"
+        },
+        {
+          "content_id": "C_04489",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Bagus cocok"
+        }
+      ]
+    },
+    {
+      "cluster_id": 0,
+      "row_count": 6,
+      "percentage": 0.03,
+      "top_terms": [
+        {
+          "term": "aga",
+          "weight": 0.4403
+        },
+        {
+          "term": "luar negri",
+          "weight": 0.4214
+        },
+        {
+          "term": "negri",
+          "weight": 0.398
+        },
+        {
+          "term": "klw",
+          "weight": 0.376
+        },
+        {
+          "term": "pke",
+          "weight": 0.3712
+        },
+        {
+          "term": "luar",
+          "weight": 0.3076
+        },
+        {
+          "term": "tpi",
+          "weight": 0.3037
+        },
+        {
+          "term": "membantu",
+          "weight": 0.0006
+        },
+        {
+          "term": "game luar",
+          "weight": 0.0006
+        },
+        {
+          "term": "berguna",
+          "weight": 0.0004
+        },
+        {
+          "term": "bagi",
+          "weight": 0.0004
+        },
+        {
+          "term": "game",
+          "weight": 0.0002
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_06581",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Mantap pokony.. Tpi sinyalny aga lemot klw di pke di luar negri"
+        },
+        {
+          "content_id": "C_07422",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "sangat membantu untuk kita yg ada d luar negri"
+        },
+        {
+          "content_id": "C_11298",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Cukup bagus banyak yang dari luar negri kalau bisa terjemah bahasa inggrisnya"
+        },
+        {
+          "content_id": "C_07461",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Sangat membntu bagi sy di luar negri"
+        },
+        {
+          "content_id": "C_10414",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Berguna banget buat gw yang di luar negri"
+        }
+      ]
+    },
+    {
+      "cluster_id": 6,
+      "row_count": 6,
+      "percentage": 0.03,
+      "top_terms": [
+        {
+          "term": "keamanan terjaga",
+          "weight": 0.3779
+        },
+        {
+          "term": "kereen",
+          "weight": 0.377
+        },
+        {
+          "term": "membantu biaya",
+          "weight": 0.3719
+        },
+        {
+          "term": "terjaga",
+          "weight": 0.3542
+        },
+        {
+          "term": "keamanan",
+          "weight": 0.3376
+        },
+        {
+          "term": "biaya transaksi",
+          "weight": 0.3334
+        },
+        {
+          "term": "pengguna",
+          "weight": 0.2333
+        },
+        {
+          "term": "ribet",
+          "weight": 0.2273
+        },
+        {
+          "term": "biaya",
+          "weight": 0.2204
+        },
+        {
+          "term": "transaksi",
+          "weight": 0.1971
+        },
+        {
+          "term": "membantu",
+          "weight": 0.171
+        },
+        {
+          "term": "aplikasinya",
+          "weight": 0.0009
+        },
+        {
+          "term": "aplikasinya membantu",
+          "weight": 0.0006
+        },
+        {
+          "term": "cara",
+          "weight": 0.0005
+        },
+        {
+          "term": "gaada",
+          "weight": 0.0004
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_06049",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Kereen. Apk nya sangat membantu. Ga ada biaya transaksi. Keamanan terjaga. Mepermudah pengguna. Ga ribet pake nya. Heheehheh :)"
+        },
+        {
+          "content_id": "C_08609",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Apk nya sangat membantu, Ga ada biaya transaksi, Keamanan terjaga, Mepermudah pengguna, Ga ribet pake nya"
+        },
+        {
+          "content_id": "C_08610",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Apk nya sangat membantu, tidak ada biaya transaksi, keamanan terjaga, mempermudah pengguna, ga ribet pakenya"
+        },
+        {
+          "content_id": "C_08786",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Aplikasinya sangat membantu tidak ada biaya transaksi, keaamanannya terjaga, dan tidak ribet cara pake aplikasinya"
+        },
+        {
+          "content_id": "C_07412",
+          "Sentiment": "Positive",
+          "Emotion": "Happy",
+          "content": "Sangat membantu sekali.tingkatkan pelanyanan yg cepat dan keamanan yg terjaga dengan baik."
+        }
+      ]
+    },
+    {
+      "cluster_id": 11,
+      "row_count": 5,
+      "percentage": 0.02,
+      "top_terms": [
+        {
+          "term": "tersedia",
+          "weight": 0.9985
+        },
+        {
+          "term": "handphone",
+          "weight": 0.0015
+        },
+        {
+          "term": "daring",
+          "weight": 0.0013
+        },
+        {
+          "term": "aplikasinya",
+          "weight": 0.0007
+        },
+        {
+          "term": "kata",
+          "weight": 0.0007
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_16827",
+          "Sentiment": "Negative",
+          "Emotion": "Sad",
+          "content": "Aplikasi ini tidak tersedia diiphone"
+        },
+        {
+          "content_id": "C_16378",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Vpn indonesia ini bagus jg . Tapi tersedia juga tidak untuk laptop/pc ? Jika tersedia saya download dmna yaa"
+        },
+        {
+          "content_id": "C_16200",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Untuk handphone iPhone app ini apa belum tersedia ya mind"
+        },
+        {
+          "content_id": "C_16297",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Update dong aplikasinya. Masih banyak kata yang belum tersedia, padahal di  daring udah ada"
+        },
+        {
+          "content_id": "C_18633",
+          "Sentiment": "Negative",
+          "Emotion": "Sad",
+          "content": "Kenapa aplikasi ngga bisa diinstal. Katanya tidak tersedia untuk kamu"
+        }
+      ]
+    },
+    {
+      "cluster_id": 5,
+      "row_count": 3,
+      "percentage": 0.01,
+      "top_terms": [
+        {
+          "term": "teknologi",
+          "weight": 0.8995
+        },
+        {
+          "term": "berita",
+          "weight": 0.4315
+        },
+        {
+          "term": "kbbi",
+          "weight": 0.0015
+        },
+        {
+          "term": "istilah",
+          "weight": 0.0015
+        },
+        {
+          "term": "kamus",
+          "weight": 0.0013
+        },
+        {
+          "term": "olahraga",
+          "weight": 0.0011
+        },
+        {
+          "term": "perbanyak",
+          "weight": 0.0009
+        },
+        {
+          "term": "lgi",
+          "weight": 0.0008
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_18961",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Kurang berita gadget dan teknologi nya."
+        },
+        {
+          "content_id": "C_01242",
+          "Sentiment": "Negative",
+          "Emotion": "Anger",
+          "content": "Kamus yg buruk, banyak istilah teknologi, fisika, kimia, dan biologi yg gak ada di kbbi"
+        },
+        {
+          "content_id": "C_13006",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Lebih bagus lgi kalo olahraga sama teknologi d perbanyak"
+        }
+      ]
+    },
+    {
+      "cluster_id": 8,
+      "row_count": 3,
+      "percentage": 0.01,
+      "top_terms": [
+        {
+          "term": "trouble",
+          "weight": 0.7795
+        },
+        {
+          "term": "hari",
+          "weight": 0.3046
+        },
+        {
+          "term": "malam hari",
+          "weight": 0.2448
+        },
+        {
+          "term": "melakukan transaksi",
+          "weight": 0.2147
+        },
+        {
+          "term": "mengalami",
+          "weight": 0.1994
+        },
+        {
+          "term": "malam",
+          "weight": 0.1924
+        },
+        {
+          "term": "mengecewakan",
+          "weight": 0.1868
+        },
+        {
+          "term": "melakukan",
+          "weight": 0.1831
+        },
+        {
+          "term": "sampe",
+          "weight": 0.1653
+        },
+        {
+          "term": "transaksi",
+          "weight": 0.1352
+        },
+        {
+          "term": "klau",
+          "weight": 0.0005
+        },
+        {
+          "term": "dl",
+          "weight": 0.0005
+        },
+        {
+          "term": "transfer",
+          "weight": 0.0005
+        },
+        {
+          "term": "peringatan",
+          "weight": 0.0003
+        },
+        {
+          "term": "cs respon",
+          "weight": 0.0003
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_01888",
+          "Sentiment": "Negative",
+          "Emotion": "Anger",
+          "content": "Sering mengalami trouble dan trouble nya sampe berhari², sangat mengecewakan saat mau melakukan transaksi!! Lebih baik trouble itu di malam hari jgn sepanjang hari!"
+        },
+        {
+          "content_id": "C_10754",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Bintang 4 dl ya klau gak ada trouble saat masuk dan transaksi nanti ditmbhkan lg"
+        },
+        {
+          "content_id": "C_01694",
+          "Sentiment": "Negative",
+          "Emotion": "Anger",
+          "content": "Perbaiki dulu kinerjanya baru tak tambah bintangnya, tiap hari transfer selalu ada yang trouble, kalau memang trouble dari awal, waktu pertama dikasih peringatan kalau trouble, bukan pas sudah transfer baru bilang trouble Chat cs juga respon lambaat,"
+        }
+      ]
+    },
+    {
+      "cluster_id": 2,
+      "row_count": 1,
+      "percentage": 0.0,
+      "top_terms": [
+        {
+          "term": "kata",
+          "weight": 0.2572
+        },
+        {
+          "term": "layar utama",
+          "weight": 0.2459
+        },
+        {
+          "term": "ulang kata",
+          "weight": 0.2459
+        },
+        {
+          "term": "diarahkan",
+          "weight": 0.2418
+        },
+        {
+          "term": "memasukkan",
+          "weight": 0.2273
+        },
+        {
+          "term": "huruf",
+          "weight": 0.2214
+        },
+        {
+          "term": "tugas",
+          "weight": 0.2037
+        },
+        {
+          "term": "utama",
+          "weight": 0.2011
+        },
+        {
+          "term": "terakhir",
+          "weight": 0.1987
+        },
+        {
+          "term": "mencari kata",
+          "weight": 0.1932
+        },
+        {
+          "term": "maka",
+          "weight": 0.1925
+        },
+        {
+          "term": "menemukan",
+          "weight": 0.1881
+        },
+        {
+          "term": "terkini",
+          "weight": 0.1842
+        },
+        {
+          "term": "kalah",
+          "weight": 0.1829
+        },
+        {
+          "term": "layar",
+          "weight": 0.1797
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_19958",
+          "Sentiment": "Negative",
+          "Emotion": "Sad",
+          "content": "Sangat menbantu namun juga merepotkan. Saat mencari kata dengan memasukkan beberapa huruf, lalu menemukan yang dimaksud dan kembali, maka kita akan diarahkan ke layar utama, alih-alih ke guliran terakhir. Pun hal itu juga terjadi setelah pindah dari "
+        }
+      ]
+    },
+    {
+      "cluster_id": 3,
+      "row_count": 1,
+      "percentage": 0.0,
+      "top_terms": [
+        {
+          "term": "jalur",
+          "weight": 0.6323
+        },
+        {
+          "term": "pinggir",
+          "weight": 0.3196
+        },
+        {
+          "term": "kota",
+          "weight": 0.2491
+        },
+        {
+          "term": "jalan",
+          "weight": 0.2345
+        },
+        {
+          "term": "tol jalan",
+          "weight": 0.2163
+        },
+        {
+          "term": "ekstrim",
+          "weight": 0.2163
+        },
+        {
+          "term": "jalan kota",
+          "weight": 0.2163
+        },
+        {
+          "term": "jalan tol",
+          "weight": 0.1963
+        },
+        {
+          "term": "kepada developer",
+          "weight": 0.1891
+        },
+        {
+          "term": "tol",
+          "weight": 0.1605
+        },
+        {
+          "term": "kepada",
+          "weight": 0.1517
+        },
+        {
+          "term": "sebagai",
+          "weight": 0.1505
+        },
+        {
+          "term": "sayang",
+          "weight": 0.1347
+        },
+        {
+          "term": "semakin",
+          "weight": 0.1336
+        },
+        {
+          "term": "cuman",
+          "weight": 0.1282
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_20486",
+          "Sentiment": "Negative",
+          "Emotion": "Sad",
+          "content": "Setelah update oke semakin bagus. Tapi sayang ya. Jalur pinggir ya sudah gak bisa di gunakan. Mohon kepada developer. Sebagai saran semua kota harus ada jalur pinggir ya. Jalur yang curam jalur yang ekstrim. Jgn cuman jalan tol saja sama jalan kota."
+        }
+      ]
+    },
+    {
+      "cluster_id": 4,
+      "row_count": 1,
+      "percentage": 0.0,
+      "top_terms": [
+        {
+          "term": "transfer",
+          "weight": 0.2906
+        },
+        {
+          "term": "kelamaan",
+          "weight": 0.2764
+        },
+        {
+          "term": "aga",
+          "weight": 0.2643
+        },
+        {
+          "term": "bank transfer",
+          "weight": 0.2605
+        },
+        {
+          "term": "opsi",
+          "weight": 0.2487
+        },
+        {
+          "term": "metode",
+          "weight": 0.2474
+        },
+        {
+          "term": "rekening tujuan",
+          "weight": 0.2474
+        },
+        {
+          "term": "kartu debit",
+          "weight": 0.243
+        },
+        {
+          "term": "transfer uang",
+          "weight": 0.241
+        },
+        {
+          "term": "nyampe",
+          "weight": 0.2276
+        },
+        {
+          "term": "debit",
+          "weight": 0.2245
+        },
+        {
+          "term": "kartu",
+          "weight": 0.2168
+        },
+        {
+          "term": "lambat",
+          "weight": 0.2101
+        },
+        {
+          "term": "gabisa",
+          "weight": 0.2087
+        },
+        {
+          "term": "tujuan",
+          "weight": 0.2022
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_18400",
+          "Sentiment": "Negative",
+          "Emotion": "Fear",
+          "content": "Jadi aga lambat untuk transfer uang, metode yg baru kurang memuaskan. Pake opsi kartu debit gabisa terus, bank transfer kelamaan nyampe ke rekening tujuan."
+        }
+      ]
+    },
+    {
+      "cluster_id": 9,
+      "row_count": 1,
+      "percentage": 0.0,
+      "top_terms": [
+        {
+          "term": "fitur bus",
+          "weight": 0.3397
+        },
+        {
+          "term": "game jalan",
+          "weight": 0.3397
+        },
+        {
+          "term": "bus mobil",
+          "weight": 0.3397
+        },
+        {
+          "term": "penambahan fitur",
+          "weight": 0.3034
+        },
+        {
+          "term": "setia",
+          "weight": 0.2734
+        },
+        {
+          "term": "lampu merah",
+          "weight": 0.2686
+        },
+        {
+          "term": "merah",
+          "weight": 0.2577
+        },
+        {
+          "term": "penambahan",
+          "weight": 0.2448
+        },
+        {
+          "term": "game",
+          "weight": 0.242
+        },
+        {
+          "term": "lampu",
+          "weight": 0.2202
+        },
+        {
+          "term": "bang",
+          "weight": 0.2169
+        },
+        {
+          "term": "mobil",
+          "weight": 0.2089
+        },
+        {
+          "term": "jalan",
+          "weight": 0.1842
+        },
+        {
+          "term": "fitur",
+          "weight": 0.1733
+        },
+        {
+          "term": "bus",
+          "weight": 0.1639
+        }
+      ],
+      "representative_samples": [
+        {
+          "content_id": "C_15931",
+          "Sentiment": "Neutral",
+          "Emotion": "Neutral",
+          "content": "Tolong dong bang gw setia game ini, ya jalan nya kurang extrem.. Penambahan fitur di bus nya, sama mobil dalam game dan penalti kalo terobos lampu merah.. Gw kasih B4 dulu deh"
+        }
+      ]
+    }
+  ]
+}

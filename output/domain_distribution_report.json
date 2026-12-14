@@ -1,0 +1,94 @@
+{
+  "input_file": "dataset/processed/cleaned_dataset.csv",
+  "output_file": "dataset/processed/annotated_dataset.csv",
+  "validation_sample_file": "output/domain_validation_sample.csv",
+  "total_rows": 21514,
+  "domain_distribution": {
+    "General": 12547,
+    "Game": 4385,
+    "Finance": 2461,
+    "News": 1430,
+    "Education": 691
+  },
+  "domain_percentage": {
+    "General": 58.32,
+    "Game": 20.38,
+    "Finance": 11.44,
+    "News": 6.65,
+    "Education": 3.21
+  },
+  "annotation_method_distribution": {
+    "general_fallback": 12547,
+    "keyword": 8941,
+    "tfidf_centroid": 26
+  },
+  "domain_by_sentiment": {
+    "Education": {
+      "('Education', 'Positive')": 386,
+      "('Education', 'Neutral')": 222,
+      "('Education', 'Negative')": 83
+    },
+    "Finance": {
+      "('Finance', 'Negative')": 1272,
+      "('Finance', 'Positive')": 733,
+      "('Finance', 'Neutral')": 456
+    },
+    "Game": {
+      "('Game', 'Negative')": 1735,
+      "('Game', 'Neutral')": 1518,
+      "('Game', 'Positive')": 1132
+    },
+    "General": {
+      "('General', 'Neutral')": 4737,
+      "('General', 'Negative')": 4001,
+      "('General', 'Positive')": 3809
+    },
+    "News": {
+      "('News', 'Negative')": 621,
+      "('News', 'Neutral')": 430,
+      "('News', 'Positive')": 379
+    }
+  },
+  "domain_by_emotion": {
+    "Education": {
+      "('Education', 'Happy')": 378,
+      "('Education', 'Neutral')": 222,
+      "('Education', 'Sad')": 56,
+      "('Education', 'Anger')": 15,
+      "('Education', 'Fear')": 12,
+      "('Education', 'Love')": 8
+    },
+    "Finance": {
+      "('Finance', 'Happy')": 717,
+      "('Finance', 'Sad')": 689,
+      "('Finance', 'Neutral')": 456,
+      "('Finance', 'Anger')": 360,
+      "('Finance', 'Fear')": 223,
+      "('Finance', 'Love')": 16
+    },
+    "Game": {
+      "('Game', 'Neutral')": 1518,
+      "('Game', 'Happy')": 1105,
+      "('Game', 'Sad')": 790,
+      "('Game', 'Anger')": 677,
+      "('Game', 'Fear')": 268,
+      "('Game', 'Love')": 27
+    },
+    "General": {
+      "('General', 'Neutral')": 4737,
+      "('General', 'Happy')": 3671,
+      "('General', 'Sad')": 1969,
+      "('General', 'Anger')": 1411,
+      "('General', 'Fear')": 621,
+      "('General', 'Love')": 138
+    },
+    "News": {
+      "('News', 'Neutral')": 430,
+      "('News', 'Happy')": 376,
+      "('News', 'Sad')": 243,
+      "('News', 'Anger')": 231,
+      "('News', 'Fear')": 147,
+      "('News', 'Love')": 3
+    }
+  }
+}

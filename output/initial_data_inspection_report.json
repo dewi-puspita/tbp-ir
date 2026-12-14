@@ -1,0 +1,207 @@
+{
+  "file_info": {
+    "path": "dataset/raw/Multilabel Sentiment and Emotion Dataset from Indonesian Mobile Application Review.csv",
+    "delimiter": ";",
+    "raw_shape": {
+      "rows": 21696,
+      "columns": 12
+    },
+    "main_shape": {
+      "rows": 21696,
+      "columns": 3
+    },
+    "raw_columns": [
+      "content",
+      "Sentiment",
+      "Emotion",
+      "Unnamed: 3",
+      "Unnamed: 4",
+      "Unnamed: 5",
+      "Unnamed: 6",
+      "Unnamed: 7",
+      "Unnamed: 8",
+      "Unnamed: 9",
+      "Unnamed: 10",
+      "Unnamed: 11"
+    ],
+    "main_columns": [
+      "content",
+      "Sentiment",
+      "Emotion"
+    ],
+    "unnamed_columns_count": 9,
+    "unnamed_columns_with_values": {
+      "Unnamed: 3": 3,
+      "Unnamed: 4": 2,
+      "Unnamed: 5": 2,
+      "Unnamed: 6": 1,
+      "Unnamed: 8": 1,
+      "Unnamed: 9": 1,
+      "Unnamed: 10": 1,
+      "Unnamed: 11": 1
+    }
+  },
+  "schema_and_missing": {
+    "dtypes": {
+      "content": "object",
+      "Sentiment": "object",
+      "Emotion": "object"
+    },
+    "missing_values": {
+      "content": 0,
+      "Sentiment": 32,
+      "Emotion": 32
+    }
+  },
+  "duplicates": {
+    "exact_duplicate_rows": 45,
+    "duplicate_content_only": 52
+  },
+  "text_quality": {
+    "empty_or_whitespace_only": 0,
+    "contains_replacement_char_ufffd": 0,
+    "char_length_stats": {
+      "min": 1,
+      "median": 54.0,
+      "mean": 92.45,
+      "max": 1085
+    },
+    "word_count_stats": {
+      "min": 1,
+      "median": 9.0,
+      "mean": 14.91,
+      "max": 151
+    }
+  },
+  "label_distributions": {
+    "sentiment_raw": {
+      "Negative": 7639,
+      "Neutral": 7439,
+      "Positive": 6508,
+      "'Negative '": 71,
+      "<MISSING>": 32,
+      "negative": 6,
+      "' Positive'": 1
+    },
+    "emotion_raw": {
+      "Neutral": 7439,
+      "Happy": 6316,
+      "Sad": 3751,
+      "Anger": 2694,
+      "Fear": 1271,
+      "Love": 193,
+      "<MISSING>": 32
+    },
+    "sentiment_label_anomalies": {
+      "'Negative '": 71,
+      "'negative'": 6,
+      "' Positive'": 1
+    },
+    "emotion_label_anomalies": {},
+    "sentiment_emotion_pairs_raw": [
+      {
+        "sentiment": " Positive",
+        "emotion": "Happy",
+        "count": 1
+      },
+      {
+        "sentiment": "Negative",
+        "emotion": "Anger",
+        "count": 2647
+      },
+      {
+        "sentiment": "Negative",
+        "emotion": "Fear",
+        "count": 1251
+      },
+      {
+        "sentiment": "Negative",
+        "emotion": "Sad",
+        "count": 3741
+      },
+      {
+        "sentiment": "Negative ",
+        "emotion": "Anger",
+        "count": 45
+      },
+      {
+        "sentiment": "Negative ",
+        "emotion": "Fear",
+        "count": 18
+      },
+      {
+        "sentiment": "Negative ",
+        "emotion": "Sad",
+        "count": 8
+      },
+      {
+        "sentiment": "Neutral",
+        "emotion": "Neutral",
+        "count": 7439
+      },
+      {
+        "sentiment": "Positive",
+        "emotion": "Happy",
+        "count": 6315
+      },
+      {
+        "sentiment": "Positive",
+        "emotion": "Love",
+        "count": 193
+      },
+      {
+        "sentiment": "negative",
+        "emotion": "Anger",
+        "count": 2
+      },
+      {
+        "sentiment": "negative",
+        "emotion": "Fear",
+        "count": 2
+      },
+      {
+        "sentiment": "negative",
+        "emotion": "Sad",
+        "count": 2
+      },
+      {
+        "sentiment": "<MISSING>",
+        "emotion": "<MISSING>",
+        "count": 32
+      }
+    ],
+    "sentiment_emotion_pairs_normalized": [
+      {
+        "sentiment": "Neutral",
+        "emotion": "Neutral",
+        "count": 7439
+      },
+      {
+        "sentiment": "Positive",
+        "emotion": "Happy",
+        "count": 6316
+      },
+      {
+        "sentiment": "Negative",
+        "emotion": "Sad",
+        "count": 3751
+      },
+      {
+        "sentiment": "Negative",
+        "emotion": "Anger",
+        "count": 2694
+      },
+      {
+        "sentiment": "Negative",
+        "emotion": "Fear",
+        "count": 1271
+      },
+      {
+        "sentiment": "Positive",
+        "emotion": "Love",
+        "count": 193
+      }
+    ],
+    "normalized_pair_count": 6
+  }
+}
