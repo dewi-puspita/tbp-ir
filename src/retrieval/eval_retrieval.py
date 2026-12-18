@@ -7,7 +7,7 @@ import sys
 from pathlib import Path
 from typing import Any
 
-STEP3_SRC = Path(__file__).resolve().parents[2] / "Step_3_Embedding_Indexing" / "src"
+STEP3_SRC = Path(__file__).resolve().parent
 sys.path.insert(0, str(STEP3_SRC))
 
 from retriever import DEFAULT_RERANKER, HybridRetriever  # noqa: E402
@@ -124,15 +124,16 @@ def evaluate_mode(
 
 
 def main():
-    step4_out = Path(__file__).resolve().parents[1] / "outputs"
-    repo_root = Path(__file__).resolve().parents[3]
+    repo_root = Path(__file__).resolve().parents[2]
+    qrels_dir = repo_root / "retrieval/qrels"
+    eval_out = repo_root / "output/retrieval"
 
     ap = argparse.ArgumentParser(description="Evaluate retrieval on Qrels (Ablation A1/A2).")
-    ap.add_argument("--queries", default=str(step4_out / "queries_test.jsonl"))
-    ap.add_argument("--qrels", default=str(step4_out / "qrels_test.jsonl"))
+    ap.add_argument("--queries", default=str(qrels_dir / "queries_test.jsonl"))
+    ap.add_argument("--qrels", default=str(qrels_dir / "qrels_test.jsonl"))
     ap.add_argument(
         "--index-root",
-        default=str(repo_root / "fase 3/Step_3_Embedding_Indexing/outputs/indexes"),
+        default=str(repo_root / "retrieval/vector_db"),
     )
     ap.add_argument("--model", choices=["e5", "minilm"], default="e5")
     ap.add_argument("--strategy", choices=["fixed", "heading_aware", "hierarchical"], default="heading_aware")
@@ -144,7 +145,7 @@ def main():
     ap.add_argument("--k-reviews", type=int, default=7)
     ap.add_argument("--use-domain-filter", action="store_true", help="Filter labeled_review by query domain (with fallback).")
     ap.add_argument("--local-files-only", action="store_true")
-    ap.add_argument("--output", default=str(step4_out / "retrieval_eval_report.json"))
+    ap.add_argument("--output", default=str(eval_out / "retrieval_eval_report.json"))
     args = ap.parse_args()
 
     queries = load_jsonl(Path(args.queries))

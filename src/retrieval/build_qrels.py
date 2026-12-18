@@ -10,7 +10,7 @@ from typing import Any
 
 import pandas as pd
 
-STEP3_SRC = Path(__file__).resolve().parents[2] / "Step_3_Embedding_Indexing" / "src"
+STEP3_SRC = Path(__file__).resolve().parent
 sys.path.insert(0, str(STEP3_SRC))
 
 from retriever import HybridRetriever  # noqa: E402
@@ -351,15 +351,15 @@ def finalize_from_sheet(sheet_path: Path, queries_path: Path, output_dir: Path) 
 
 
 def main():
-    repo_root = Path(__file__).resolve().parents[3]
+    repo_root = Path(__file__).resolve().parents[2]
     ap = argparse.ArgumentParser(description="Build pooled Qrels from test_gold_annotation.json.")
     ap.add_argument("--gold", default=str(repo_root / "dataset/processed/test_gold_annotation.json"))
     ap.add_argument("--test-csv", default=str(repo_root / "dataset/processed/test.csv"))
     ap.add_argument(
         "--index-root",
-        default=str(repo_root / "fase 3/Step_3_Embedding_Indexing/outputs/indexes"),
+        default=str(repo_root / "retrieval/vector_db"),
     )
-    ap.add_argument("--output-dir", default=str(Path(__file__).resolve().parents[1] / "outputs"))
+    ap.add_argument("--output-dir", default=str(repo_root / "retrieval/qrels"))
     ap.add_argument("--local-files-only", action="store_true")
     ap.add_argument("--finalize", action="store_true", help="Freeze Qrels from reviewed qrels_review_sheet.csv.")
     args = ap.parse_args()

@@ -14,7 +14,7 @@ def main():
     ap.add_argument("--strategy", choices=["fixed", "heading_aware", "hierarchical"], required=True)
     ap.add_argument("--query", required=True)
     ap.add_argument("--top-k", type=int, default=5)
-    ap.add_argument("--index-root", default="outputs/indexes")
+    ap.add_argument("--index-root", default="retrieval/vector_db")
     args = ap.parse_args()
 
     folder = Path(args.index_root) / args.model / args.strategy

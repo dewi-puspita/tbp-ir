@@ -1,7 +1,7 @@
 {
-  "corpus_path": "../Step_2_Label_Policy/retrieval_corpus.jsonl",
-  "policy_source_path": "../Step_2_Label_Policy/Label_Policy_v1.0.md",
-  "output_dir": "outputs",
+  "corpus_path": "retrieval/corpus/retrieval_corpus.jsonl",
+  "policy_source_path": "label_policy/Label_Policy_v1.0.md",
+  "output_dir": "retrieval",
   "models": {
     "e5": "intfloat/multilingual-e5-small",
     "minilm": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"

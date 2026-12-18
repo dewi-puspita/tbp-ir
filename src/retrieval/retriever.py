@@ -59,7 +59,7 @@ class HybridRetriever:
 
     def __init__(
         self,
-        index_root: str | Path = "outputs/indexes",
+        index_root: str | Path = "retrieval/vector_db",
         dense_model_key: str = "e5",
         strategy: str = "heading_aware",
         reranker_model: str | None = None,
@@ -76,7 +76,11 @@ class HybridRetriever:
             self.metadata = [json.loads(line) for line in f if line.strip()]
         self.chunk_map = {row["chunk_id"]: row for row in self.metadata}
 
-        bm25_dir = self.index_root / "bm25" / strategy
+        bm25_dir = (
+            self.index_root.parent / "bm25" / strategy
+            if self.index_root.name == "vector_db"
+            else self.index_root / "bm25" / strategy
+        )
         with open(bm25_dir / "bm25_index.pkl", "rb") as f:
             bm25_obj = pickle.load(f)
         self.bm25: BM25Okapi = (
@@ -292,7 +296,7 @@ def main():
     ap.add_argument("--policy-version", default=None)
     ap.add_argument("--reranker-model", default=DEFAULT_RERANKER)
     ap.add_argument("--local-files-only", action="store_true")
-    ap.add_argument("--index-root", default="outputs/indexes")
+    ap.add_argument("--index-root", default="retrieval/vector_db")
     ap.add_argument("--show-trace", action="store_true")
     args = ap.parse_args()
 

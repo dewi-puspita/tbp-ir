@@ -110,7 +110,7 @@ def build_bm25_for_strategy(
     ]
     bm25 = BM25Okapi(corpus_tokens, k1=k1, b=b)
 
-    folder = output_dir / "bm25" / strategy
+    folder = output_dir / strategy if output_dir.name == "bm25" else output_dir / "bm25" / strategy
     folder.mkdir(parents=True, exist_ok=True)
     with open(folder / "bm25_index.pkl", "wb") as f:
         pickle.dump(bm25.to_dict(), f)
@@ -135,8 +135,8 @@ def build_bm25_for_strategy(
 
 def main():
     ap = argparse.ArgumentParser(description="Build Okapi BM25 indexes for chunk strategies.")
-    ap.add_argument("--chunks-dir", default="outputs/chunks")
-    ap.add_argument("--output-dir", default="outputs/indexes")
+    ap.add_argument("--chunks-dir", default="retrieval/embedding/chunks")
+    ap.add_argument("--output-dir", default="retrieval/bm25")
     ap.add_argument("--k1", type=float, default=1.5)
     ap.add_argument("--b", type=float, default=0.75)
     args = ap.parse_args()
