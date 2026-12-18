@@ -40,6 +40,8 @@ class RetrievalAdapter:
         mode: str = "dense",
         top_k: int | None = None,
         domain: str | None = None,
+        document_type: str | None = None,
+        policy_version: str | None = None,
     ) -> dict[str, Any]:
         self._ensure_loaded()
         assert self._retriever is not None
@@ -51,6 +53,8 @@ class RetrievalAdapter:
             top_k=k,
             candidate_k=cand_k,
             domain=domain,
+            document_type=document_type,
+            policy_version=policy_version,
         )
 
     @staticmethod

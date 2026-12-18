@@ -22,6 +22,7 @@ ROOT_DIR = Path(__file__).resolve().parents[2]
 if str(Path(__file__).resolve().parent) not in sys.path:
     sys.path.insert(0, str(Path(__file__).resolve().parent))
 
+from agent_tools import run_b6_agentic  # noqa: E402
 from llm_backend import BaseLLMBackend, CompactLLMBackend, MockLLMBackend, OllamaLLMBackend  # noqa: E402
 from prompts import PROMPT_VERSIONS, build_messages  # noqa: E402
 from retrieval_adapter import RetrievalAdapter  # noqa: E402
@@ -57,13 +58,25 @@ def run_single_item(
     retrieved_context = ""
     retrieved_ids: list[str] = []
 
+    if config_id == "B6":
+        pred = run_b6_agentic(
+            item=item,
+            backend=backend,
+            seed=seed,
+            train_csv=train_csv,
+            retriever=retriever,
+            policy_version=policy_version,
+        )
+        pred.update({"config_id": config_id, "seed": seed})
+        return pred
+
     if config_id == "B2" and retriever is not None:
         res = retriever.search(item["content"], mode="dense")
         hits = res.get("results", [])
         retrieved_context = RetrievalAdapter.format_context(hits)
         retrieved_ids = [h["chunk_id"] for h in hits]
-    elif config_id in ("B3", "B4", "B5", "B6") and retriever is not None:
-        # Anggota 2 & 3: customize B4 (sufficiency + retry), B5 (LoRA), B6 (tool calling) here
+    elif config_id in ("B3", "B4", "B5") and retriever is not None:
+        # Anggota 2 & 3: customize B4 (sufficiency + retry) & B5 (LoRA) here
         domain_filter = item["domain"] if item["domain"] and item["domain"] != "General" else None
         res = retriever.search(item["content"], mode="hybrid_rerank", domain=domain_filter)
         hits = res.get("results", [])

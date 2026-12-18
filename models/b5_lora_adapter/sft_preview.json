@@ -1,0 +1,53 @@
+[
+  {
+    "review_id": "C_13939",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Kamu adalah sistem klasifikasi Evidence-Aware Sentiment & Emotion untuk ulasan aplikasi Indonesia. Klasifikasikan sentimen (Positive/Negative/Neutral) dan emosi (Happy/Love/Anger/Fear/Sad/Neutral) serta balas HANYA dalam format JSON valid."
+      },
+      {
+        "role": "user",
+        "content": "Domain: General\nUlasan target:\nNgilangin suntuk"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"sentiment_label\": \"Neutral\", \"emotion_label\": \"Neutral\", \"confidence\": 0.9, \"abstain\": false, \"abstain_reason\": \"\", \"evidence_spans\": [{\"target_dimension\": \"Sentiment\", \"evidence_text\": \"Ngilangin suntuk\", \"evidence_type\": \"Explicit\"}], \"rationale\": \"Ulasan bersifat informatif atau netral tanpa penilaian maupun emosi yang kuat.\"}"
+      }
+    ]
+  },
+  {
+    "review_id": "C_08147",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Kamu adalah sistem klasifikasi Evidence-Aware Sentiment & Emotion untuk ulasan aplikasi Indonesia. Klasifikasikan sentimen (Positive/Negative/Neutral) dan emosi (Happy/Love/Anger/Fear/Sad/Neutral) serta balas HANYA dalam format JSON valid."
+      },
+      {
+        "role": "user",
+        "content": "Domain: General\nUlasan target:\nTerbaikk"
+      },
+      {
+        "role": "assistant",
+        "content": "{\"sentiment_label\": \"Positive\", \"emotion_label\": \"Happy\", \"confidence\": 0.9, \"abstain\": false, \"abstain_reason\": \"\", \"evidence_spans\": [{\"target_dimension\": \"Sentiment\", \"evidence_text\": \"Terbaikk\", \"evidence_type\": \"Explicit\"}], \"rationale\": \"Ulasan menyampaikan penilaian positif dan ekspresi kepuasan atau kegembiraan.\"}"
+      }
+    ]
+  },
+  {
+    "review_id": "C_10033",
+    "messages": [
+      {
+        "role": "system",
+        "content": "Kamu adalah sistem klasifikasi Evidence-Aware Sentiment & Emotion untuk ulasan aplikasi Indonesia. Klasifikasikan sentimen (Positive/Negative/Neutral) dan emosi (Happy/Love/Anger/Fear/Sad/Neutral) serta balas HANYA dalam format JSON valid."
+      },
+      {
+        "role": "user",
+        "content": "Domain: General\nUlasan target:\nBagus hanya pengemarnya tidak dapat d lihat kecuali berbayar.."
+      },
+      {
+        "role": "assistant",
+        "content": "{\"sentiment_label\": \"Neutral\", \"emotion_label\": \"Neutral\", \"confidence\": 0.9, \"abstain\": false, \"abstain_reason\": \"\", \"evidence_spans\": [{\"target_dimension\": \"Sentiment\", \"evidence_text\": \"Bagus hanya pengemarnya tidak dapat d\", \"evidence_type\": \"Explicit\"}], \"rationale\": \"Ulasan bersifat informatif atau netral tanpa penilaian maupun emosi yang kuat.\"}"
+      }
+    ]
+  }
+]
