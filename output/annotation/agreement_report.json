@@ -1,0 +1,30 @@
+{
+  "total_reviews": 100,
+  "annotators": [
+    "llm_gemini",
+    "llm_groq",
+    "llm_openrouter"
+  ],
+  "fleiss_kappa_sentiment": 0.8251,
+  "fleiss_kappa_emotion": 0.6043,
+  "mean_pairwise_span_token_f1": 0.714,
+  "unanimous_both_count": 96,
+  "needs_adjudication_count": 4,
+  "pairwise": {
+    "llm_gemini_vs_llm_groq": {
+      "cohen_kappa_sentiment": 0.8237,
+      "cohen_kappa_emotion": 0.5345,
+      "span_token_f1": 0.7064
+    },
+    "llm_gemini_vs_llm_openrouter": {
+      "cohen_kappa_sentiment": 0.8034,
+      "cohen_kappa_emotion": 0.5009,
+      "span_token_f1": 0.7176
+    },
+    "llm_groq_vs_llm_openrouter": {
+      "cohen_kappa_sentiment": 0.8497,
+      "cohen_kappa_emotion": 0.812,
+      "span_token_f1": 0.7182
+    }
+  }
+}
