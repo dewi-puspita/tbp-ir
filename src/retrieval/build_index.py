@@ -21,8 +21,8 @@ def load_jsonl(path):
 def main():
     ap = argparse.ArgumentParser()
     ap.add_argument("--model", choices=MODELS, required=True)
-    ap.add_argument("--chunks-dir", default="outputs/chunks")
-    ap.add_argument("--output-dir", default="outputs/indexes")
+    ap.add_argument("--chunks-dir", default="retrieval/embedding/chunks")
+    ap.add_argument("--output-dir", default="retrieval/vector_db")
     ap.add_argument("--batch-size", type=int, default=32)
     args = ap.parse_args()
 

@@ -172,7 +172,7 @@ def main():
     ap.add_argument("--no-split-doc-type", action="store_true", help="Use single mixed search (for Naive RAG B2).")
     ap.add_argument("--reranker-model", default=DEFAULT_RERANKER)
     ap.add_argument("--local-files-only", action="store_true")
-    ap.add_argument("--index-root", default="outputs/indexes")
+    ap.add_argument("--index-root", default="retrieval/vector_db")
     args = ap.parse_args()
 
     retriever = HybridRetriever(

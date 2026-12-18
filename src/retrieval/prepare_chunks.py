@@ -54,7 +54,7 @@ def main():
     ap.add_argument("--e5-model", default="intfloat/multilingual-e5-small")
     ap.add_argument("--fixed-size", type=int, default=180)
     ap.add_argument("--overlap", type=int, default=30)
-    ap.add_argument("--output", default="outputs/chunks")
+    ap.add_argument("--output", default="retrieval/embedding/chunks")
     args = ap.parse_args()
 
     corpus = read_jsonl(Path(args.corpus))
