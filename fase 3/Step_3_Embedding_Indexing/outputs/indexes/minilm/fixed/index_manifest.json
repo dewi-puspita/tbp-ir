@@ -1,0 +1,10 @@
+{
+  "embedding_model_key": "minilm",
+  "embedding_model_name": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2",
+  "dimension": 384,
+  "normalized": true,
+  "similarity": "cosine_similarity_via_inner_product",
+  "index_type": "faiss.IndexFlatIP",
+  "chunk_strategy": "fixed",
+  "document_count": 340
+}

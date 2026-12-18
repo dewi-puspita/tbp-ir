@@ -1,0 +1,94 @@
+{
+  "corpus_name": "Evidence-Aware Sentiment & Emotion Retrieval Corpus",
+  "corpus_version": "v1.0-final",
+  "created_utc": "2026-12-18T04:14:14.831219+00:00",
+  "document_count": 301,
+  "review_document_count": 300,
+  "policy_document_count": 1,
+  "policy_section_count": 56,
+  "sources": [
+    {
+      "file": "train.csv",
+      "role": "training_review_documents",
+      "records": 300,
+      "sha256": "ce5f971fc92f466ce305d9b88508f0e90b7322d3ed39fd065ab72ac46f55d118",
+      "provenance": {
+        "dataset_title": "Multilabel Multiclass Sentiment and Emotion Dataset from Indonesian Mobile Application Review",
+        "creators": [
+          "Riccosan",
+          "Karen Etania Saputra"
+        ],
+        "publication": "Data in Brief, Volume 50 (2023), Article 109576",
+        "publication_doi": "10.1016/j.dib.2023.109576",
+        "dataset_repository": "Zenodo",
+        "dataset_doi": "10.5281/zenodo.8268213",
+        "dataset_landing_page": "https://doi.org/10.5281/zenodo.8268213",
+        "dataset_license_status": "Not independently verified from the repository record during this preparation; confirm the license metadata on the Zenodo record before redistribution.",
+        "article_license": "CC BY 4.0 applies to the Data in Brief article as stated in the article; this should not be assumed to establish the license of the separate dataset files.",
+        "attribution": "Riccosan and Karen Etania Saputra (2023)."
+      }
+    },
+    {
+      "file": "Label_Policy_v1.0.md",
+      "role": "classification_policy",
+      "records": 1,
+      "sha256": "cc0be104c638a90f612770531b777a164be4e87e68a6fc8ef1621a8e24dc0b7c",
+      "provenance": {
+        "origin": "Project-authored policy derived from project scope, dataset label schema, and annotation decisions.",
+        "version": "v1.0",
+        "license": "Project-created material; no external license assigned in this register."
+      }
+    }
+  ],
+  "corpus_artifact": {
+    "file": "retrieval_corpus.jsonl",
+    "sha256": "add4a37d82ec09be01ddbe3b6579d9b56778796f3abc92282af93cf1b4e9201e",
+    "format": "JSON Lines",
+    "encoding": "UTF-8"
+  },
+  "split_boundary": {
+    "train": "included: 300 labeled reviews",
+    "validation": "excluded from retrieval corpus",
+    "test": "excluded and locked for final evaluation"
+  },
+  "schema_review_documents": [
+    "document_id",
+    "content",
+    "domain",
+    "sentiment",
+    "emotion",
+    "source",
+    "document_type",
+    "policy_version"
+  ],
+  "schema_policy_document": [
+    "document_id",
+    "content",
+    "source",
+    "document_type",
+    "policy_version",
+    "effective_status",
+    "section_inventory",
+    "chunking_strategy",
+    "chunking_status"
+  ],
+  "policy_chunking_plan": {
+    "strategy": "section_aware",
+    "status": "pending_step_3",
+    "metadata_per_chunk": [
+      "document_id",
+      "document_type",
+      "policy_version",
+      "section_id",
+      "section_title",
+      "source_reference",
+      "effective_status"
+    ],
+    "note": "The policy remains one complete source document in Step 2. Step 3 will create retrievable chunks from the section inventory; the full policy text is retained as the source of truth."
+  },
+  "notes": [
+    "The source article describes the original dataset as multilabel multiclass with one sentiment label and one emotion label per sentence. The project uses one label per dimension in accordance with its selected schema.",
+    "The article's CC BY 4.0 notice is for the article. Dataset-file licensing must be confirmed separately on the Zenodo record.",
+    "No validation or test records or gold labels are included in this corpus."
+  ]
+}

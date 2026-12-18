@@ -1,0 +1,20 @@
+{
+  "qrels_version": "v1.0-draft",
+  "canonical_chunk_strategy": "heading_aware",
+  "doc_version": "v1.0",
+  "total_queries": 100,
+  "answerable_queries": 100,
+  "unanswerable_queries": 0,
+  "total_pooled_pairs": 3100,
+  "total_positive_qrels": 1196,
+  "relevance_counts": {
+    "level_1": 721,
+    "level_2": 475
+  },
+  "sha256": {
+    "queries_test": "ff9c235009b8b5f1a8aab691dd671ab9f5df54a1e59122bc1ab3d63a46818d4c",
+    "qrels_test_jsonl": "4ecda4c6ac96981cde0a17d63713685006689b1c6a15650cbfd8386e11205105",
+    "qrels_test_tsv": "573f185fd0cbbef7685ae8ebdd751cf87643ffe4c8e9c205ea35f5aaba98f549",
+    "qrels_review_sheet": "2f0dd7bcb39853e8b51d195d4990f00b92cc8295aea55c5c519ea816bd6e817d"
+  }
+}

@@ -1,0 +1,10 @@
+{
+  "embedding_model_key": "e5",
+  "embedding_model_name": "intfloat/multilingual-e5-small",
+  "dimension": 384,
+  "normalized": true,
+  "similarity": "cosine_similarity_via_inner_product",
+  "index_type": "faiss.IndexFlatIP",
+  "chunk_strategy": "hierarchical",
+  "document_count": 354
+}

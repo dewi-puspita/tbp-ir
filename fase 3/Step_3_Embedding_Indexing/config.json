@@ -1,0 +1,17 @@
+{
+  "corpus_path": "../Step_2_Label_Policy/retrieval_corpus.jsonl",
+  "policy_source_path": "../Step_2_Label_Policy/Label_Policy_v1.0.md",
+  "output_dir": "outputs",
+  "models": {
+    "e5": "intfloat/multilingual-e5-small",
+    "minilm": "sentence-transformers/paraphrase-multilingual-MiniLM-L12-v2"
+  },
+  "chunking": {
+    "fixed_chunk_tokens": 180,
+    "fixed_overlap_tokens": 30,
+    "max_policy_chunk_tokens": 350
+  },
+  "retrieval": {
+    "top_k": 5
+  }
+}

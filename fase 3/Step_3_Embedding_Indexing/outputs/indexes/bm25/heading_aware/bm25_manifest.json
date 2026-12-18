@@ -1,0 +1,9 @@
+{
+  "retriever_type": "bm25_okapi",
+  "k1": 1.5,
+  "b": 0.75,
+  "chunk_strategy": "heading_aware",
+  "document_count": 353,
+  "vocab_size": 2077,
+  "avgdl": 23.238
+}
