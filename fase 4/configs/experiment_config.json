@@ -1,0 +1,29 @@
+{
+  "experiment_version": "v1.0",
+  "backend": "ollama",
+  "base_model": "llama3.2:3b",
+  "hf_base_model": "meta-llama/Llama-3.2-3B-Instruct",
+  "ollama_url": "http://localhost:11434",
+  "generation": {
+    "temperature": 0.2,
+    "top_p": 0.9,
+    "max_new_tokens": 384
+  },
+  "repeatability_seeds": [42, 123, 456],
+  "retrieval": {
+    "index_root": "fase 3/Step_3_Embedding_Indexing/outputs/indexes",
+    "dense_model_key": "e5",
+    "strategy": "heading_aware",
+    "reranker_model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",
+    "top_k": 5,
+    "candidate_k": 20
+  },
+  "splits": {
+    "train": "dataset/processed/train.csv",
+    "validation": "dataset/processed/validation.csv",
+    "test": "dataset/processed/test.csv",
+    "test_gold": "dataset/processed/test_gold_annotation.json"
+  },
+  "policy_version": "v1.0",
+  "output_dir": "output/experiments"
+}
