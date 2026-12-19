@@ -1,0 +1,50 @@
+[
+  {
+    "ablation": "A5",
+    "variant": "without_tool_calling_parent_B4",
+    "config_id": "B4",
+    "split": "test",
+    "num_runs": 3,
+    "macro_f1_sentiment": 0.716,
+    "macro_f1_emotion": 0.2869,
+    "evidence_span_f1": 0.6624,
+    "evidence_support_rate": 0.78,
+    "tool_calls_total": 0,
+    "tool_correctness_rate": 0.0,
+    "unsafe_call_rate": 0.0,
+    "budget_overrun_rate": 0.0,
+    "avg_latency_ms": 33290.56
+  },
+  {
+    "ablation": "A5",
+    "variant": "without_tool_calling_B5",
+    "config_id": "B5",
+    "split": "test",
+    "num_runs": 3,
+    "macro_f1_sentiment": 0.522,
+    "macro_f1_emotion": 0.2278,
+    "evidence_span_f1": 0.7247,
+    "evidence_support_rate": 0.8533,
+    "tool_calls_total": 0,
+    "tool_correctness_rate": 0.0,
+    "unsafe_call_rate": 0.0,
+    "budget_overrun_rate": 0.0,
+    "avg_latency_ms": 14401.84
+  },
+  {
+    "ablation": "A5",
+    "variant": "with_guarded_tool_calling",
+    "config_id": "B6",
+    "split": "test",
+    "num_runs": 3,
+    "macro_f1_sentiment": 0.6834,
+    "macro_f1_emotion": 0.3202,
+    "evidence_span_f1": 0.687,
+    "evidence_support_rate": 0.8333,
+    "tool_calls_total": 1345,
+    "tool_correctness_rate": 0.9948,
+    "unsafe_call_rate": 0.0,
+    "budget_overrun_rate": 0.0233,
+    "avg_latency_ms": 18476.99
+  }
+]

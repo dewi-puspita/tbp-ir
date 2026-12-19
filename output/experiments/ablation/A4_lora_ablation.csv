@@ -1,0 +1,5 @@
+ablation,variant,config_id,split,num_runs,macro_f1_sentiment,macro_f1_emotion,evidence_span_f1,evidence_support_rate,avg_latency_ms,avg_tokens,domain_macro_f1_sentiment
+A4,no_adapter,B4,validation,3,0.7352,0.4193,0.0,0.7833,31070.65,1237.73,"{""Education"": 0.5, ""Finance"": 0.5234, ""Game"": 0.7587, ""General"": 0.7637, ""News"": 0.5556}"
+A4,lora_qlora,B5,validation,3,0.6482,0.4951,0.0,0.85,14540.48,970.73,"{""Education"": 1.0, ""Finance"": 0.6069, ""Game"": 0.1937, ""General"": 0.727, ""News"": 0.85}"
+A4,no_adapter,B4,test,3,0.716,0.2869,0.6624,0.78,33290.56,1225.4,"{""Education"": 0.8, ""Finance"": 0.671, ""Game"": 0.6814, ""General"": 0.7422, ""News"": 0.9286}"
+A4,lora_qlora,B5,test,3,0.522,0.2278,0.7247,0.8533,14401.84,965.47,"{""Education"": 0.8, ""Finance"": 0.7967, ""Game"": 0.4685, ""General"": 0.5376, ""News"": 0.3818}"

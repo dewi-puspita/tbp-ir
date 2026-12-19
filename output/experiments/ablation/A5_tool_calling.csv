@@ -1,0 +1,4 @@
+ablation,variant,config_id,split,num_runs,macro_f1_sentiment,macro_f1_emotion,evidence_span_f1,evidence_support_rate,tool_calls_total,tool_correctness_rate,unsafe_call_rate,budget_overrun_rate,avg_latency_ms
+A5,without_tool_calling_parent_B4,B4,test,3,0.716,0.2869,0.6624,0.78,0,0.0,0.0,0.0,33290.56
+A5,without_tool_calling_B5,B5,test,3,0.522,0.2278,0.7247,0.8533,0,0.0,0.0,0.0,14401.84
+A5,with_guarded_tool_calling,B6,test,3,0.6834,0.3202,0.687,0.8333,1345,0.9948,0.0,0.0233,18476.99

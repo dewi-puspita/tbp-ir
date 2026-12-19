@@ -1,0 +1,35 @@
+[
+  {
+    "mode": "dense",
+    "dense_model": "e5",
+    "strategy": "heading_aware",
+    "evaluated_queries": 100,
+    "Recall@5": 0.124,
+    "Recall@10": 0.2764,
+    "nDCG@10": 0.2904,
+    "MRR@10": 0.3332,
+    "avg_latency_ms": 67.27
+  },
+  {
+    "mode": "bm25",
+    "dense_model": "e5",
+    "strategy": "heading_aware",
+    "evaluated_queries": 100,
+    "Recall@5": 0.1119,
+    "Recall@10": 0.2289,
+    "nDCG@10": 0.2321,
+    "MRR@10": 0.3083,
+    "avg_latency_ms": 1.47
+  },
+  {
+    "mode": "hybrid",
+    "dense_model": "e5",
+    "strategy": "heading_aware",
+    "evaluated_queries": 100,
+    "Recall@5": 0.1294,
+    "Recall@10": 0.2827,
+    "nDCG@10": 0.286,
+    "MRR@10": 0.3542,
+    "avg_latency_ms": 67.41
+  }
+]

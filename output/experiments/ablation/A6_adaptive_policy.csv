@@ -1,0 +1,17 @@
+ablation,policy,config_id,split,slice,n_predictions,macro_f1_sentiment,macro_f1_emotion,avg_retrieval_attempts,avg_tokens,avg_latency_ms,tokens_per_f1_point
+A6,fixed_retrieval,B3,test,ALL,300,0.701,0.2973,1.0,889.08,27781.97,1268.4
+A6,fixed_retrieval,B3,test,domain:Education,9,0.875,0.875,1.0,979.11,27606.85,1119.0
+A6,fixed_retrieval,B3,test,domain:Finance,33,0.6875,0.3438,1.0,1032.61,30457.02,1502.0
+A6,fixed_retrieval,B3,test,domain:Game,60,0.6149,0.3557,1.0,1051.67,34744.16,1710.3
+A6,fixed_retrieval,B3,test,domain:General,177,0.7264,0.4151,1.0,810.94,24952.64,1116.3
+A6,fixed_retrieval,B3,test,domain:News,21,0.9286,0.2917,1.0,819.1,27608.67,882.1
+A6,fixed_retrieval,B3,test,length:long_>=8w,171,0.662,0.2708,1.0,981.89,30897.46,1483.1
+A6,fixed_retrieval,B3,test,length:short_<8w,129,0.7418,0.3935,1.0,766.05,23652.15,1032.7
+A6,adaptive_retrieval,B4,test,ALL,300,0.7162,0.2869,1.0,1225.41,33290.56,1711.0
+A6,adaptive_retrieval,B4,test,domain:Education,9,0.8,0.8,1.0,1395.56,32717.74,1744.4
+A6,adaptive_retrieval,B4,test,domain:Finance,33,0.671,0.3214,1.0,1532.85,37549.43,2284.4
+A6,adaptive_retrieval,B4,test,domain:Game,60,0.6814,0.4139,1.0,1552.97,42939.32,2279.1
+A6,adaptive_retrieval,B4,test,domain:General,177,0.7422,0.3988,1.0,1050.73,29072.11,1415.8
+A6,adaptive_retrieval,B4,test,domain:News,21,0.9286,0.25,1.0,1205.76,34831.12,1298.5
+A6,adaptive_retrieval,B4,test,length:long_>=8w,171,0.6805,0.2747,1.0,1373.95,37267.24,2019.1
+A6,adaptive_retrieval,B4,test,length:short_<8w,129,0.7497,0.3672,1.0,1028.5,28019.14,1371.9

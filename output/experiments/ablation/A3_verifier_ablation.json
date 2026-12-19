@@ -1,0 +1,34 @@
+[
+  {
+    "ablation": "A3",
+    "variant": "no_verifier",
+    "config_id": "B3",
+    "split": "test",
+    "num_runs": 3,
+    "macro_f1_sentiment": 0.7009,
+    "macro_f1_emotion": 0.2972,
+    "evidence_span_f1": 0.6423,
+    "evidence_support_rate": 0.63,
+    "unsupported_claim_rate": 0.37,
+    "false_refusal_or_abstain_rate": 0.01,
+    "selective_accuracy_sentiment": 0.7542,
+    "avg_repair_trigger_rate": 0.0,
+    "avg_dropped_ungrounded_spans": 0.0
+  },
+  {
+    "ablation": "A3",
+    "variant": "verifier_plus_bounded_repair",
+    "config_id": "B4",
+    "split": "test",
+    "num_runs": 3,
+    "macro_f1_sentiment": 0.716,
+    "macro_f1_emotion": 0.2869,
+    "evidence_span_f1": 0.6624,
+    "evidence_support_rate": 0.78,
+    "unsupported_claim_rate": 0.22,
+    "false_refusal_or_abstain_rate": 0.0733,
+    "selective_accuracy_sentiment": 0.7806,
+    "avg_repair_trigger_rate": 0.2667,
+    "avg_dropped_ungrounded_spans": 87.33
+  }
+]
