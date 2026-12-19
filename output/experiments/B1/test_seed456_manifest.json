@@ -1,0 +1,13 @@
+{
+  "config_id": "B1",
+  "split": "test",
+  "seed": 456,
+  "num_items": 100,
+  "backend": "ollama",
+  "base_model": "llama3.2:3b",
+  "adapter_path": null,
+  "prompt_version": "b1_structured_v1.0",
+  "policy_version": "v1.0",
+  "timestamp_utc": "2026-12-18T16:23:45.784419+00:00",
+  "output_file": "output\\experiments\\B1\\test_seed456.jsonl"
+}
