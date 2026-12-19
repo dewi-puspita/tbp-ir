@@ -11,7 +11,7 @@
   },
   "repeatability_seeds": [42, 123, 456],
   "retrieval": {
-    "index_root": "fase 3/Step_3_Embedding_Indexing/outputs/indexes",
+    "index_root": "retrieval/vector_db",
     "dense_model_key": "e5",
     "strategy": "heading_aware",
     "reranker_model": "cross-encoder/mmarco-mMiniLMv2-L12-H384-v1",

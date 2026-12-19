@@ -1,0 +1,3 @@
+config_id,num_runs,macro_f1_sentiment_mean,macro_f1_sentiment_std,macro_f1_emotion_mean,macro_f1_emotion_std,evidence_span_f1_mean,evidence_span_f1_std,evidence_support_rate_mean,evidence_support_rate_std,unsupported_claim_rate_mean,unsupported_claim_rate_std,abstention_rate_mean,abstention_rate_std,selective_accuracy_sentiment_mean,selective_accuracy_sentiment_std,avg_latency_ms_mean,avg_latency_ms_std,avg_tokens_mean,avg_tokens_std
+B3,3,0.7009,0.0099,0.2972,0.0084,0.6423,0.0154,0.63,0.0265,0.37,0.0265,0.01,0.0,0.7542,0.0117,27781.9767,3331.3332,889.1,1.1136
+B4,3,0.716,0.0045,0.2869,0.0019,0.6624,0.022,0.78,0.02,0.22,0.02,0.0733,0.0058,0.7806,0.0056,33290.5567,2614.8233,1225.4,17.7654

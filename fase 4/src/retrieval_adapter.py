@@ -7,7 +7,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
-FASE3_SRC = ROOT_DIR / "fase 3" / "Step_3_Embedding_Indexing" / "src"
+FASE3_SRC = ROOT_DIR / "src" / "retrieval"
 
 
 class RetrievalAdapter:
