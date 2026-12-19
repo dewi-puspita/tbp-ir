@@ -1,0 +1,13 @@
+{
+  "config_id": "B5",
+  "split": "validation",
+  "seed": 456,
+  "num_items": 60,
+  "backend": "hf",
+  "base_model": "unsloth/Llama-3.2-3B-Instruct",
+  "adapter_path": "models/b5_lora_adapter",
+  "prompt_version": "rag_evidence_v1.0",
+  "policy_version": "v1.0",
+  "timestamp_utc": "2026-12-19T04:46:05.364747+00:00",
+  "output_file": "output/experiments/B5/validation_seed456.jsonl"
+}

@@ -1,0 +1,18 @@
+{
+  "base_model": "unsloth/Llama-3.2-3B-Instruct",
+  "train_csv": "dataset/processed/train.csv",
+  "train_sha256": "eaa5d724031ffe5656af677ce53f47450a21e59431efb014184d3533d12df2f6",
+  "train_rows": 300,
+  "seed": 42,
+  "epochs": 3,
+  "batch_size": 4,
+  "grad_accum": 4,
+  "learning_rate": 0.0002,
+  "lora_r": 16,
+  "lora_alpha": 32,
+  "lora_dropout": 0.05,
+  "train_loss": 0.121,
+  "elapsed_sec": 622.94,
+  "peak_vram_mb": 6751.71,
+  "adapter_dir": "/content/tbp-ir/models/b5_lora_adapter"
+}
