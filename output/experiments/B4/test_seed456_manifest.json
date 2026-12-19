@@ -1,0 +1,13 @@
+{
+  "config_id": "B4",
+  "split": "test",
+  "seed": 456,
+  "num_items": 100,
+  "backend": "ollama",
+  "base_model": "llama3.2:3b",
+  "adapter_path": null,
+  "prompt_version": "rag_evidence_v1.0",
+  "policy_version": "v1.0",
+  "timestamp_utc": "2026-12-19T01:24:37.119353+00:00",
+  "output_file": "output\\experiments\\B4\\test_seed456.jsonl"
+}
