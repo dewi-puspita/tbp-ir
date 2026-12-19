@@ -1,0 +1,72 @@
+[
+  {
+    "config_id": "B0",
+    "abstention_rate": 0.0,
+    "selective_accuracy_sentiment": 0.8333,
+    "selective_accuracy_emotion": 0.6433,
+    "false_abstention_rate": 0.0,
+    "high_conf_count": 0,
+    "high_conf_error_rate_sentiment": 0.0,
+    "high_conf_error_rate_emotion": 0.0
+  },
+  {
+    "config_id": "B1",
+    "abstention_rate": 0.01,
+    "selective_accuracy_sentiment": 0.7407,
+    "selective_accuracy_emotion": 0.7374,
+    "false_abstention_rate": 0.01,
+    "high_conf_count": 285,
+    "high_conf_error_rate_sentiment": 0.2386,
+    "high_conf_error_rate_emotion": 0.2316
+  },
+  {
+    "config_id": "B2",
+    "abstention_rate": 0.0,
+    "selective_accuracy_sentiment": 0.7467,
+    "selective_accuracy_emotion": 0.4867,
+    "false_abstention_rate": 0.0,
+    "high_conf_count": 273,
+    "high_conf_error_rate_sentiment": 0.2051,
+    "high_conf_error_rate_emotion": 0.4799
+  },
+  {
+    "config_id": "B3",
+    "abstention_rate": 0.01,
+    "selective_accuracy_sentiment": 0.7542,
+    "selective_accuracy_emotion": 0.5084,
+    "false_abstention_rate": 0.01,
+    "high_conf_count": 269,
+    "high_conf_error_rate_sentiment": 0.2045,
+    "high_conf_error_rate_emotion": 0.4647
+  },
+  {
+    "config_id": "B4",
+    "abstention_rate": 0.0733,
+    "selective_accuracy_sentiment": 0.7806,
+    "selective_accuracy_emotion": 0.5,
+    "false_abstention_rate": 0.0733,
+    "high_conf_count": 258,
+    "high_conf_error_rate_sentiment": 0.1938,
+    "high_conf_error_rate_emotion": 0.4845
+  },
+  {
+    "config_id": "B5",
+    "abstention_rate": 0.0167,
+    "selective_accuracy_sentiment": 0.5119,
+    "selective_accuracy_emotion": 0.4136,
+    "false_abstention_rate": 0.0167,
+    "high_conf_count": 295,
+    "high_conf_error_rate_sentiment": 0.4881,
+    "high_conf_error_rate_emotion": 0.5864
+  },
+  {
+    "config_id": "B6",
+    "abstention_rate": 0.01,
+    "selective_accuracy_sentiment": 0.7576,
+    "selective_accuracy_emotion": 0.4949,
+    "false_abstention_rate": 0.01,
+    "high_conf_count": 284,
+    "high_conf_error_rate_sentiment": 0.2254,
+    "high_conf_error_rate_emotion": 0.493
+  }
+]

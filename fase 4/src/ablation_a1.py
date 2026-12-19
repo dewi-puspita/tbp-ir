@@ -85,7 +85,7 @@ def main() -> None:
                 queries=queries,
                 qrels_by_query=qrels_by_query,
                 mode=mode,
-                section_matching=True,
+                use_section_matching=True,
                 split_doc_type=True,
                 k_policy=3,
                 k_reviews=7,

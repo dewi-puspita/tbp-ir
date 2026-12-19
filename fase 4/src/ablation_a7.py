@@ -101,7 +101,7 @@ def main() -> None:
                 config_id="B3",
                 content=item["content"],
                 train_csv=train_csv,
-                retrieved_context=ctx["formatted_context"],
+                retrieved_context=ctx["context_text"],
             )
             gen = backend.generate(messages, seed=args.seed)
             pred = normalize_prediction(

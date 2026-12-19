@@ -26,16 +26,21 @@ DEFINISI LABEL:
 
 ATURAN KETAT:
 1. evidence_text HARUS salinan persis (exact substring) dari teks ulasan, JANGAN diparafrasekan.
-2. Jika teks terlalu ambigu atau tidak punya bukti cukup, set "abstain": true dan isi "abstain_reason".
-3. Berikan "confidence" antara 0.0 sampai 1.0.
-4. Balas HANYA JSON valid sesuai skema:
+2. evidence_spans WAJIB berisi 2 item: satu untuk target_dimension "Sentiment" dan satu untuk target_dimension "Emotion".
+3. PERHATIKAN SARKASME / IRONI: jika ulasan berisi kata pujian (mis. "keren", "mantap", "bagus", "hebat", "mengajarkan kesabaran") tetapi diikuti atau digabung dengan keluhan, bug, error, atau gangguan aplikasi (mis. "keluar sendiri", "force close", "lemot", "gagal", "nyesel"), maka sentiment_label HARUS "Negative" (bukan "Positive") dan emotion_label sesuai kekesalan/kekecewaan pengguna (mis. "Anger" atau "Sad").
+4. Jika teks terlalu ambigu atau tidak punya bukti cukup, set "abstain": true dan isi "abstain_reason".
+5. Berikan "confidence" antara 0.0 sampai 1.0.
+6. Balas HANYA JSON valid sesuai skema:
 {
   "sentiment_label": "Positive|Negative|Neutral|Abstain",
   "emotion_label": "Happy|Love|Anger|Fear|Sad|Neutral|Abstain",
   "confidence": 0.0,
   "abstain": false,
   "abstain_reason": "",
-  "evidence_spans": [{"target_dimension": "Sentiment|Emotion", "evidence_text": "...", "evidence_type": "Explicit|Implicit"}],
+  "evidence_spans": [
+    {"target_dimension": "Sentiment", "evidence_text": "...", "evidence_type": "Explicit|Implicit"},
+    {"target_dimension": "Emotion", "evidence_text": "...", "evidence_type": "Explicit|Implicit"}
+  ],
   "rationale": "..."
 }"""
 

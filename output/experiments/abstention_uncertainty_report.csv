@@ -1,0 +1,8 @@
+config_id,abstention_rate,selective_accuracy_sentiment,selective_accuracy_emotion,false_abstention_rate,high_conf_count,high_conf_error_rate_sentiment,high_conf_error_rate_emotion
+B0,0.0,0.8333,0.6433,0.0,0,0.0,0.0
+B1,0.01,0.7407,0.7374,0.01,285,0.2386,0.2316
+B2,0.0,0.7467,0.4867,0.0,273,0.2051,0.4799
+B3,0.01,0.7542,0.5084,0.01,269,0.2045,0.4647
+B4,0.0733,0.7806,0.5,0.0733,258,0.1938,0.4845
+B5,0.0167,0.5119,0.4136,0.0167,295,0.4881,0.5864
+B6,0.01,0.7576,0.4949,0.01,284,0.2254,0.493

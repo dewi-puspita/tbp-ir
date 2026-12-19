@@ -1,0 +1,22 @@
+[
+  {
+    "context_token_budget": 600,
+    "num_items": 60,
+    "macro_f1_sentiment": 0.7386,
+    "macro_f1_emotion": 0.3913,
+    "evidence_support_rate": 0.8,
+    "avg_latency_ms": 40710.9,
+    "p95_latency_ms": 60723.35,
+    "avg_tokens": 1245.87
+  },
+  {
+    "context_token_budget": 1500,
+    "num_items": 60,
+    "macro_f1_sentiment": 0.7315,
+    "macro_f1_emotion": 0.3787,
+    "evidence_support_rate": 0.8,
+    "avg_latency_ms": 35141.57,
+    "p95_latency_ms": 53966.34,
+    "avg_tokens": 1247.05
+  }
+]
