@@ -19,13 +19,13 @@ st.set_page_config(
     layout="centered",
     initial_sidebar_state="collapsed",
 )
-st.title("Evidence-Aware Sentiment & Emotion")
-st.caption("Klasifikasi sentimen & emosi ulasan aplikasi Bahasa Indonesia berbasis **B4 (Adaptive RAG)** + *Guardrails*.")
+st.title("Evidence-Aware Sentiment & Emotion Classification")
+st.caption("Klasifikasi sentimen dan emosi pada teks ulasan aplikasi Bahasa Indonesia")
 
 review_text = st.text_area(
-    "Masukkan teks ulasan pengguna:",
+    "Masukkan teks ulasan:",
     height=130,
-    placeholder="Contoh: Aplikasinya sering force close setelah update, bikin kesal banget!",
+    placeholder="Contoh: Aplikasinya sering force close setelah update, bikin kesel banget!",
 )
 
 if st.button("Analisis Ulasan", type="primary", use_container_width=True):
