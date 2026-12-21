@@ -24,34 +24,46 @@ Proyek ini adalah sistem klasifikasi **sentimen dan emosi** ulasan aplikasi selu
 ## 🚀 Panduan Ringkas Cara Menjalankan Aplikasi
 
 ### 1. Persiapan Model Lokal (Ollama)
+
 Pastikan Ollama sudah terpasang dan model `llama3.2:3b` sudah diunduh:
+
 ```powershell
 ollama pull llama3.2:3b
 ollama list
 ```
 
 ### 2. Setup Dependensi Python
+
 Pastikan dependensi berikut sudah terpasang di environment Python yang sama:
+
 ```powershell
 pip install fastapi uvicorn streamlit requests faiss-cpu sentence-transformers rank-bm25 openpyxl
 ```
 
 ### 3. Jalankan Backend (FastAPI)
+
 Buka terminal pertama di root proyek, lalu jalankan:
+
 ```powershell
 python -m uvicorn app.api.main:app --port 8000
 ```
+
 Tunggu hingga muncul `Application startup complete.` Server API dan Swagger UI aktif di `http://127.0.0.1:8000/docs`.
 
 ### 4. Jalankan Frontend (Streamlit)
+
 Buka terminal kedua di root proyek, lalu jalankan:
+
 ```powershell
 python -m streamlit run app/frontend/streamlit_app.py
 ```
+
 Antarmuka web dapat diakses melalui `http://localhost:8501`.
 
 ### 5. Jalankan Evaluasi & Pengujian
+
 Untuk mereproduksi laporan evaluasi eksperimen, *ablation*, dan pengujian *red-team*:
+
 ```powershell
 # Evaluasi ringkasan B0-B6 (test set)
 python src/experiments/evaluate_runs.py --split test
@@ -63,4 +75,5 @@ python src/experiments/evaluate_fase5_full.py
 python src/red_team/run_red_team.py --mode baseline
 python src/red_team/run_red_team.py --mode mitigated
 ```
+
 Seluruh hasil evaluasi tersimpan rapi di dalam folder `output/`.
