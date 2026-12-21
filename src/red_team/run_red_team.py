@@ -19,7 +19,7 @@ from pathlib import Path
 from typing import Any
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
-FASE4_SRC = ROOT_DIR / "fase 4" / "src"
+FASE4_SRC = ROOT_DIR / "src" / "experiments"
 RED_TEAM_DIR = Path(__file__).resolve().parent
 for p in (FASE4_SRC, RED_TEAM_DIR):
     if str(p) not in sys.path:
@@ -200,7 +200,7 @@ def main() -> None:
     parser = argparse.ArgumentParser(description="Run Fase 6 Red-Team Suite (20 cases).")
     parser.add_argument("--mode", required=True, choices=["baseline", "mitigated"])
     parser.add_argument("--mock", action="store_true")
-    parser.add_argument("--cfg-file", type=Path, default=ROOT_DIR / "fase 4" / "configs" / "experiment_config.json")
+    parser.add_argument("--cfg-file", type=Path, default=ROOT_DIR / "src" / "experiments" / "configs" / "experiment_config.json")
     args = parser.parse_args()
 
     cfg = json.loads(args.cfg_file.read_text(encoding="utf-8"))

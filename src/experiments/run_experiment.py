@@ -315,7 +315,7 @@ def main() -> None:
     parser.add_argument("--backend", default="", choices=["", "ollama", "hf", "mock"], help="Override backend.")
     parser.add_argument("--model", default="", help="Override model name (e.g. llama3.2:3b or fine-tuned GGUF).")
     parser.add_argument("--mock", action="store_true", help="Use CPU mock backend instead of real LLM.")
-    parser.add_argument("--cfg-file", type=Path, default=ROOT_DIR / "fase 4" / "configs" / "experiment_config.json")
+    parser.add_argument("--cfg-file", type=Path, default=ROOT_DIR / "src" / "experiments" / "configs" / "experiment_config.json")
     args = parser.parse_args()
 
     cfg = json.loads(args.cfg_file.read_text(encoding="utf-8"))

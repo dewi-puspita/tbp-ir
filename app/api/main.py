@@ -26,7 +26,7 @@ os.environ.setdefault("TRANSFORMERS_OFFLINE", "1")
 from fastapi import FastAPI
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
-FASE4_SRC = ROOT_DIR / "fase 4" / "src"
+FASE4_SRC = ROOT_DIR / "src" / "experiments"
 RED_TEAM_SRC = ROOT_DIR / "src" / "red_team"
 for p in (FASE4_SRC, RED_TEAM_SRC):
     if str(p) not in sys.path:
@@ -44,7 +44,7 @@ from retrieval_adapter import RetrievalAdapter  # noqa: E402
 from run_experiment import run_single_item  # noqa: E402
 
 
-CFG_PATH = ROOT_DIR / "fase 4" / "configs" / "experiment_config.json"
+CFG_PATH = ROOT_DIR / "src" / "experiments" / "configs" / "experiment_config.json"
 CFG = json.loads(CFG_PATH.read_text(encoding="utf-8"))
 LOG_PATH = ROOT_DIR / "output" / "logs" / "api_requests.jsonl"
 DEFAULT_CONFIG = "B4"

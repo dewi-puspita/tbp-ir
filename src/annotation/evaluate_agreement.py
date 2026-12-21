@@ -23,9 +23,9 @@ from openpyxl.styles import Font, PatternFill
 
 ROOT_DIR = Path(__file__).resolve().parents[2]
 DEFAULT_FILES = [
-    ROOT_DIR / "anotasi" / "llm_gemini.xlsx",
-    ROOT_DIR / "anotasi" / "llm_groq.xlsx",
-    ROOT_DIR / "anotasi" / "llm_openrouter.xlsx",
+    ROOT_DIR / "anotasi" / "annotator_desinta.xlsx",
+    ROOT_DIR / "anotasi" / "annotator_dewi.xlsx",
+    ROOT_DIR / "anotasi" / "annotator_kezia.xlsx",
 ]
 OUT_DIR = ROOT_DIR / "output" / "annotation"
 ADJ_XLSX = ROOT_DIR / "anotasi" / "adjudication_sheet.xlsx"

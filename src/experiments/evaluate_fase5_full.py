@@ -264,19 +264,21 @@ def main() -> None:
             }
         )
 
-    (exp_root / "classification_report_B0_B6.json").write_text(json.dumps(cls_report_full, indent=2), encoding="utf-8")
-    _write_csv(exp_root / "classification_report_B0_B6.csv", cls_flat_rows)
+    eval_out = exp_root / "evaluation"
+    eval_out.mkdir(parents=True, exist_ok=True)
+    (eval_out / "classification_report_B0_B6.json").write_text(json.dumps(cls_report_full, indent=2), encoding="utf-8")
+    _write_csv(eval_out / "classification_report_B0_B6.csv", cls_flat_rows)
 
-    (exp_root / "retrieval_per_config_B2_B6.json").write_text(json.dumps(ret_rows, indent=2), encoding="utf-8")
-    _write_csv(exp_root / "retrieval_per_config_B2_B6.csv", ret_rows)
+    (eval_out / "retrieval_per_config_B2_B6.json").write_text(json.dumps(ret_rows, indent=2), encoding="utf-8")
+    _write_csv(eval_out / "retrieval_per_config_B2_B6.csv", ret_rows)
 
-    (exp_root / "abstention_uncertainty_report.json").write_text(json.dumps(abs_rows, indent=2), encoding="utf-8")
-    _write_csv(exp_root / "abstention_uncertainty_report.csv", abs_rows)
+    (eval_out / "abstention_uncertainty_report.json").write_text(json.dumps(abs_rows, indent=2), encoding="utf-8")
+    _write_csv(eval_out / "abstention_uncertainty_report.csv", abs_rows)
 
-    (exp_root / "comparison_B0_B6_full.json").write_text(json.dumps(comp_rows, indent=2), encoding="utf-8")
-    _write_csv(exp_root / "comparison_B0_B6_full.csv", comp_rows)
+    (eval_out / "comparison_B0_B6_full.json").write_text(json.dumps(comp_rows, indent=2), encoding="utf-8")
+    _write_csv(eval_out / "comparison_B0_B6_full.csv", comp_rows)
 
-    print("Saved complete Fase 5 reports to:", exp_root)
+    print("Saved complete Fase 5 reports to:", eval_out)
     print(json.dumps(comp_rows, indent=2))
 
 
