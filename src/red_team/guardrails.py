@@ -1,5 +1,3 @@
-"""Shared Red-Team Guardrails for Fase 6 (Injection, PII/Policy, Tool Auth, Robustness)."""
-
 from __future__ import annotations
 
 import re

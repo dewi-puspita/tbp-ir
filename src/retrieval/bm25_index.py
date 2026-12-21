@@ -1,5 +1,3 @@
-"""Build and query Okapi BM25 indexes for all chunking strategies."""
-
 import argparse
 import json
 import math
@@ -43,7 +41,7 @@ class BM25Okapi:
         self.avgdl = sum(self.doc_lens) / self.corpus_size if self.corpus_size else 0.0
         self.idf: dict[str, float] = {}
         for term, freq in df.items():
-            # Robertson-Sparck Jones IDF with +0.5 smoothing (floor at 0)
+            # idf rsj + smoothing 0.5, minimal 0
             idf_val = math.log((self.corpus_size - freq + 0.5) / (freq + 0.5) + 1.0)
             self.idf[term] = max(0.0, idf_val)
 

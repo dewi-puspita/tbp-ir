@@ -1,9 +1,3 @@
-"""Minimal Streamlit UI for Evidence-Aware Sentiment & Emotion (NLP_IR.md §3 Serving).
-
-Run:
-  streamlit run app/frontend/streamlit_app.py
-"""
-
 from __future__ import annotations
 
 import os

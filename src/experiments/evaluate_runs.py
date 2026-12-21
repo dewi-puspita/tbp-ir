@@ -1,9 +1,3 @@
-"""Unified evaluation harness for B0-B6 predictions & 3-run repeatability metrics.
-
-Usage:
-  python src/experiments/evaluate_runs.py --split test
-"""
-
 from __future__ import annotations
 
 import argparse

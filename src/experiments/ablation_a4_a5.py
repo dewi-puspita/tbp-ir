@@ -1,14 +1,3 @@
-"""Ablation A4 & A5 (Anggota 3):
-- A4: No-Adapter (B4) vs LoRA/QLoRA (B5) — gain/drop, overfit gap, resource, OOD domain performance
-- A5: B6 Without vs With Tool Calling — tool correctness, unsafe call rate, budget overrun, end-task delta
-
-Computes directly from existing B4, B5, B6 outputs and models/b5_lora_adapter/training_log.json
-with zero extra LLM calls required.
-
-Usage:
-  python "fase 4/src/ablation_a4_a5.py"
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -59,7 +48,7 @@ def run_a4(seeds: list[int], out_dir: Path) -> dict[str, Any]:
             if not run_metrics:
                 continue
             n = len(run_metrics)
-            # Per-domain Macro-F1 Sentiment (OOD vs General)
+            # macro-f1 sentimen per domain (ood vs general)
             by_dom: dict[str, list[dict[str, Any]]] = {}
             for p in all_preds:
                 by_dom.setdefault(dom_map.get(p["review_id"], "General"), []).append(p)

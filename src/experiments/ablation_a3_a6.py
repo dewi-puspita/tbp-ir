@@ -1,14 +1,3 @@
-"""Ablation A3 & A6 (Anggota 2):
-- A3: No-Verifier (B3 / B4-raw) vs Verifier + Bounded Repair (B4)
-- A6: Fixed Retrieval Policy (B3) vs Adaptive Retrieval Policy (B4) by domain & text slice
-
-Computes directly from existing B3 and B4 experiment outputs in output/experiments/
-with zero extra LLM calls required.
-
-Usage:
-  python "fase 4/src/ablation_a3_a6.py"
-"""
-
 from __future__ import annotations
 
 import argparse

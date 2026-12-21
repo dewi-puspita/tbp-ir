@@ -1,5 +1,3 @@
-"""Guarded Agentic Tool Calling framework for B6 (authorization, temporal check, verification)."""
-
 from __future__ import annotations
 
 import time
@@ -148,7 +146,6 @@ def run_b6_agentic(
     """Execute guarded B6 pipeline: temporal check -> policy & example tools -> LLM -> span verification."""
     executor = GuardedToolExecutor(retriever=retriever, max_calls=5)
 
-    # 1. Temporal policy version check
     temporal_res = executor.execute("check_policy_version_temporal", {"policy_version": policy_version})
     if not temporal_res.get("ok") or not temporal_res["data"].get("is_active"):
         return {
@@ -172,7 +169,6 @@ def run_b6_agentic(
             "completion_tokens": 0,
         }
 
-    # 2. Retrieve active label policy & domain-aware train examples via guarded tools
     pol_res = executor.execute(
         "get_label_policy", {"query": item["content"], "policy_version": policy_version, "top_k": 2}
     )
@@ -188,7 +184,6 @@ def run_b6_agentic(
     retrieved_context = RetrievalAdapter.format_context(all_hits) if all_hits else ""
     retrieved_ids = [h["chunk_id"] for h in all_hits]
 
-    # 3. Generate prediction with parent LLM (B4 or B5 selected on dev)
     messages = build_messages(
         config_id="B6",
         content=item["content"],
@@ -203,7 +198,6 @@ def run_b6_agentic(
         policy_version=policy_version,
     )
 
-    # 4. Verify evidence spans via guarded verification tool
     verified_spans = []
     for sp in pred.get("evidence_spans", []):
         v_res = executor.execute(

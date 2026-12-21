@@ -1,5 +1,3 @@
-"""Wrapper around Fase 3 HybridRetriever for B2-B6 experiments."""
-
 from __future__ import annotations
 
 import sys

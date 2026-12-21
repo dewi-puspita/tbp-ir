@@ -1,13 +1,3 @@
-"""QLoRA fine-tuning script for B5 (on Google Colab / Kaggle GPU) using strictly train.csv (300 rows).
-
-Usage:
-  # Verify dataset formatting locally on CPU (no GPU/download required):
-  python "fase 4/src/train_lora_b5.py" --dry-run
-
-  # Run QLoRA fine-tuning on Colab/Kaggle GPU:
-  python "fase 4/src/train_lora_b5.py" --epochs 3 --batch-size 4 --lr 2e-4
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -54,7 +44,7 @@ def build_sft_records(train_csv: Path) -> list[dict[str, Any]]:
             emo = row["Emotion"].strip()
             domain = row.get("domain", "General").strip()
 
-            # Pick a short grounded substring from the review as an anchor span
+            # ambil potongan pendek dari ulasan buat contoh span
             words = content.split()
             anchor_span = " ".join(words[: min(6, len(words))])
             target_json = {

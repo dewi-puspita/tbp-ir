@@ -1,4 +1,3 @@
-# Pemeriksaan Struktur Dataset (Initial Data Inspection)
 
 from __future__ import annotations
 
@@ -44,20 +43,16 @@ def inspect_dataset(raw_path: Path, output_path: Path) -> dict[str, Any]:
 
     df = df_raw[main_cols].copy()
 
-    # Deteksi nilai teks bermasalah
     content_series = df["content"].astype(str)
     empty_or_whitespace_text = int((content_series.str.strip() == "").sum())
     encoding_replacement_char = int(content_series.str.contains("\ufffd", regex=False).sum())
 
-    # Statistik panjang teks (karakter dan kata)
     char_lengths = content_series.str.len()
     word_counts = content_series.str.split().str.len()
 
-    # Cek duplikasi
     exact_duplicates = int(df.duplicated().sum())
     duplicate_content = int(df["content"].duplicated().sum())
 
-    # Kombinasi Sentiment x Emotion
     raw_pairs = (
         df.groupby(["Sentiment", "Emotion"], dropna=False)
         .size()
@@ -91,7 +86,6 @@ def inspect_dataset(raw_path: Path, output_path: Path) -> dict[str, Any]:
         for _, r in norm_pairs.iterrows()
     ]
 
-    # Cek anomali label (whitespace atau huruf tidak standar)
     sentiment_anomalies = {
         repr(val): int(cnt)
         for val, cnt in df["Sentiment"].value_counts(dropna=False).items()

@@ -1,21 +1,3 @@
-# Domain Annotation
-"""
-Fase 1 - Step 4: Domain Discovery & Hybrid Domain Annotation
-
-Menggabungkan:
-- Tahap 4A (Discovery): Analisis top unigram/bigram & klaster topik TF-IDF.
-- Tahap 4B (Annotation): Pelabelan domain hybrid pada seluruh dataset bersih (21.514 baris):
-  1. Layer 1: Keyword / Regex matching berbasis temuan discovery.
-  2. Layer 2: TF-IDF Centroid Similarity untuk ulasan >= 8 kata yang belum tertangkap keyword.
-  3. Layer 3: Fallback ke 'General' untuk ulasan generik/pendek tanpa konteks domain.
-
-Output:
-- output/domain_discovery_report.json
-- dataset/processed/annotated_dataset.csv
-- output/domain_distribution_report.json
-- output/domain_validation_sample.csv (100 sampel terstratifikasi; tidak ditimpa jika sudah diisi)
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -38,7 +20,6 @@ ANNOTATED_DATASET_PATH = Path("dataset") / "processed" / "annotated_dataset.csv"
 DOMAIN_REPORT_PATH = Path("output") / "domain_distribution_report.json"
 VALIDATION_SAMPLE_PATH = Path("output") / "domain_validation_sample.csv"
 
-# Stopword umum ulasan aplikasi Indonesia (non-domain) untuk tahap discovery
 GENERIC_STOPWORDS = {
     "yang", "dan", "di", "ke", "dari", "ini", "itu", "nya", "yg", "ga", "gak", "nggak",
     "gk", "tidak", "tak", "aja", "saja", "ada", "untuk", "buat", "kalau", "kalo", "kl",
@@ -262,7 +243,7 @@ def annotate_domains(
     df = df.copy()
     texts = df["content"].fillna("").astype(str).tolist()
 
-    # Layer 1: Keyword / Regex Matching
+    # layer 1: cek keyword/regex
     domains: list[str] = []
     methods: list[str] = []
     confidences: list[float] = []
@@ -278,7 +259,7 @@ def annotate_domains(
             methods.append("general_fallback")
             confidences.append(0.5)
 
-    # Layer 2: TF-IDF Centroid Similarity untuk sisa ulasan >= min_words_for_sim
+    # layer 2: pakai tf-idf centroid buat sisa ulasan yang cukup panjang
     vectorizer = TfidfVectorizer(
         lowercase=True,
         token_pattern=r"(?u)\b[a-zA-Z]{2,}\b",
@@ -324,8 +305,7 @@ def annotate_domains(
     output_csv.parent.mkdir(parents=True, exist_ok=True)
     df.to_csv(output_csv, index=False, encoding="utf-8")
 
-    # Buat sampel validasi manusia (terstratifikasi per domain),
-    # jangan timpa jika user sudah mengisi human_domain.
+    # jangan timpa kalau human_domain udah diisi
     should_write_sample = True
     if sample_csv.exists():
         existing_sample = pd.read_csv(sample_csv, encoding="utf-8")

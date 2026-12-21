@@ -1,12 +1,3 @@
-"""Minimal FastAPI Serving Backend (NLP_IR.md §3 Serving).
-
-Uses the best validated configuration (B4: Adaptive RAG + Claim Verifier + Abstain)
-with Guardrails, safe fallback handling, and JSONL request/trace logging.
-
-Run:
-  uvicorn app.api.main:app --reload --port 8000
-"""
-
 from __future__ import annotations
 
 import json

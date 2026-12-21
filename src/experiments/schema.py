@@ -1,5 +1,3 @@
-"""Shared output contract, JSON parser, and validation for B0-B6 experiments."""
-
 from __future__ import annotations
 
 import json

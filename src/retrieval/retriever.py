@@ -1,5 +1,3 @@
-"""Unified retrieval engine: Dense, BM25, Hybrid (RRF), Reranker, and Metadata Filtering."""
-
 import argparse
 import json
 import pickle
@@ -118,7 +116,7 @@ class HybridRetriever:
         qvec = self.embed_model.encode(
             [q_text], convert_to_numpy=True, normalize_embeddings=True
         ).astype("float32")
-        # Search full corpus (353-359 items) so post-filtering never truncates valid matches
+        # cari di semua corpus biar gak kepotong pas post-filter
         scores, ids = self.faiss_index.search(qvec, len(self.metadata))
         hits = []
         for score, idx in zip(scores[0], ids[0]):

@@ -33,7 +33,7 @@ def main():
 
     for strategy, filename in CHUNK_FILES.items():
         rows = load_jsonl(chunks_dir / filename)
-        # E5 requires passage: prefix. MiniLM uses plain text.
+        # e5 butuh prefix passage:, minilm teks biasa
         texts = [
             ("passage: " + r["content"]) if args.model == "e5" else r["content"]
             for r in rows
@@ -42,7 +42,7 @@ def main():
             texts, batch_size=args.batch_size, show_progress_bar=True,
             convert_to_numpy=True, normalize_embeddings=True
         ).astype("float32")
-        index = faiss.IndexFlatIP(vectors.shape[1])  # cosine after L2 normalization
+        index = faiss.IndexFlatIP(vectors.shape[1])  # cosine similarity setelah normalisasi l2
         index.add(vectors)
 
         folder = out_root / strategy

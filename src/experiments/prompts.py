@@ -1,5 +1,3 @@
-"""Shared prompt registry and deterministic train-only few-shot loader for B0-B6."""
-
 from __future__ import annotations
 
 import csv

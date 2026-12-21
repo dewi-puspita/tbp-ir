@@ -1,13 +1,3 @@
-"""Compute Fleiss' Kappa, pairwise Span-level F1, disagreement log, and adjudication sheet.
-
-Usage:
-  1. Evaluate agreement across 3 annotated Excel files & generate adjudication sheet:
-     python src/annotation/evaluate_agreement.py
-
-  2. After human review of `anotasi/adjudication_sheet.xlsx`, export gold test annotations:
-     python src/annotation/evaluate_agreement.py --finalize
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -400,7 +390,6 @@ def main() -> None:
         annotators, review_ids, ADJ_XLSX, use_majority=args.majority_vote
     )
 
-    # Save disagreement_log.csv
     disagreement_csv = OUT_DIR / "disagreement_log.csv"
     with disagreement_csv.open("w", newline="", encoding="utf-8") as f:
         writer = csv.writer(f)

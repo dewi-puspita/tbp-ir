@@ -1,25 +1,3 @@
-# Split Dataset (Stratified Sampling)
-"""
-Fase 1 - Step 5 & 6: Pembagian Dataset (460 Data) & Stratified Sampling
-
-Membagi dataset beranotasi (dataset/processed/annotated_dataset.csv) menjadi:
-- dataset/train.csv       (300 data — corpus utama retrieval & training)
-- dataset/validation.csv  (60 data  — pemilihan konfigurasi & parameter)
-- dataset/test.csv        (100 data — benchmark akhir yang dikunci / locked)
-
-Stratifikasi dilakukan berdasarkan kombinasi (Sentiment, Emotion, domain)
-menggunakan Largest Remainder Method (Hamilton apportionment), disertai
-pengecekan dedup & near-duplicate lintas split (TF-IDF cosine >= 0.90) serta
-pembuatan manifest SHA-256.
-
-Output:
-- dataset/train.csv
-- dataset/validation.csv
-- dataset/test.csv
-- output/sampling_report.csv
-- output/split_manifest.json
-"""
-
 from __future__ import annotations
 
 import hashlib
@@ -89,7 +67,7 @@ def _ensure_min_pair_coverage(
     for s, e in pairs:
         sub_idx = [idx for idx in alloc.index if idx[0] == s and idx[1] == e]
         if alloc.loc[sub_idx].sum() == 0:
-            # Take 1 from the largest allocated stratum and give to the largest available stratum in this pair
+            # geser 1 kuota dari strata terbesar biar semua pair tetap kebagian
             best_target = max(sub_idx, key=lambda idx: pair_counts.loc[idx])
             donor = alloc.idxmax()
             if alloc.loc[donor] > 1:
@@ -152,12 +130,11 @@ def split_dataset(
     df = pd.read_csv(input_csv, encoding="utf-8")
     df["_norm_text"] = df["content"].astype(str).apply(_normalize_text)
 
-    # Deduplikasi teks ternormalisasi pada pool kandidat agar tidak ada near-duplicate identik
+    # dedup teks dulu biar gak ada yang kembar antar split
     df_pool = df.drop_duplicates(subset=["_norm_text"], keep="first").copy()
 
     strata_counts = df_pool.groupby(STRATA_COLS).size()
 
-    # Alokasi kuota berurutan: test (100), validation (60), train (300)
     alloc_test = _ensure_min_pair_coverage(
         _hamilton_apportion(strata_counts, SPLIT_SIZES["test"]), strata_counts
     )
@@ -195,10 +172,10 @@ def split_dataset(
         split_df = split_df.sample(frac=1.0, random_state=random_state).reset_index(drop=True)
         split_frames[split_name] = split_df
 
-    # Cek dan ganti jika ada near-duplicate lintas split (TF-IDF cosine >= 0.90)
+    # cek near-duplicate lintas split (cosine >= 0.90)
     near_dups = _find_cross_split_near_dups(split_frames, threshold=NEAR_DUP_THRESHOLD)
     if near_dups:
-        # Ganti item dari split selain 'test' (utamakan jaga test tetap stabil)
+        # ganti dari split selain test biar test set gak berubah
         for dup in near_dups:
             target_split = dup["split_b"] if dup["split_a"] == "test" else dup["split_a"]
             target_id = dup["id_b"] if dup["split_a"] == "test" else dup["id_a"]
@@ -221,12 +198,10 @@ def split_dataset(
                     split_frames[target_split].at[idx_to_replace, col] = repl.iloc[0][col]
         near_dups = _find_cross_split_near_dups(split_frames, threshold=NEAR_DUP_THRESHOLD)
 
-    # Simpan train.csv, validation.csv, test.csv
     for path, name in [(train_csv, "train"), (val_csv, "validation"), (test_csv, "test")]:
         path.parent.mkdir(parents=True, exist_ok=True)
         split_frames[name].to_csv(path, index=False, encoding="utf-8")
 
-    # Buat sampling_report.csv
     sample_460 = pd.concat(split_frames.values(), ignore_index=True)
     report_rows: list[dict[str, Any]] = []
     full_strata = df.groupby(STRATA_COLS).size()
@@ -261,7 +236,6 @@ def split_dataset(
     report_csv.parent.mkdir(parents=True, exist_ok=True)
     report_df.to_csv(report_csv, index=False, encoding="utf-8")
 
-    # Simpan manifest SHA-256 & hasil cek kebocoran
     manifest: dict[str, Any] = {
         "random_state": random_state,
         "stratified_by": STRATA_COLS,

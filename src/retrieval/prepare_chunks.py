@@ -63,7 +63,7 @@ def main():
     policy = next(x for x in corpus if x.get("document_type") == "label_policy")
     out = Path(args.output)
 
-    # Reviews are short evidence units: one review remains one chunk in all strategies.
+    # review pendek jadi 1 review = 1 chunk di semua strategi
     review_chunks = []
     for r in reviews:
         review_chunks.append({
@@ -84,7 +84,7 @@ def main():
 
     sections = split_markdown_sections(policy["content"])
 
-    # Fixed-size: pure token-window across the entire policy document (ignoring headings) for valid A1 contrast.
+    # fixed: potong berdasarkan token window aja (buat pembanding a1)
     fixed = list(review_chunks)
     for j, (s, e, chunk) in enumerate(token_windows(tokenizer, policy["content"], args.fixed_size, args.overlap)):
         fixed.append({
@@ -97,7 +97,7 @@ def main():
             "chunk_strategy": "fixed"
         })
 
-    # Heading-aware: each Markdown section is one chunk unless too long; long sections are windowed.
+    # heading-aware: 1 section markdown = 1 chunk, kalau kepanjangan baru dipotong
     heading = list(review_chunks)
     for i, sec in enumerate(sections, 1):
         text = f'## {sec["title"]}\n{sec["text"]}'
@@ -113,7 +113,7 @@ def main():
                 "chunk_strategy": "heading_aware"
             })
 
-    # Hierarchical: index child sections/chunks, retaining parent heading path in metadata.
+    # hierarchical: simpan path parent heading di metadata child chunk
     hierarchical = list(review_chunks)
     parent_stack = []
     for i, sec in enumerate(sections, 1):

@@ -1,5 +1,3 @@
-"""Step 14: Build pooled Qrels draft and finalized Qrels from test_gold_annotation.json."""
-
 import argparse
 import csv
 import hashlib
@@ -39,7 +37,7 @@ def _detect_answerable(item: dict[str, Any]) -> tuple[bool, str | None]:
     spans = item.get("evidence_spans") or []
     if not spans:
         return False, "no_evidence_spans"
-    # Mark off-mapping tie cases or explicit insufficient notes if present
+    # tandain kasus tie atau note yang kurang jelas
     note = (item.get("adjudication_notes") or "").lower()
     if "insufficient" in note or "unanswerable" in note:
         return False, "adjudication_insufficient"
@@ -141,7 +139,7 @@ def generate_qrels(
             }
         )
 
-        # Pool candidates from dense, bm25, and hybrid (separately for policy & reviews)
+        # gabungin kandidat dari dense, bm25, sama hybrid
         pooled_cids: set[str] = set()
         for mode in ("dense", "bm25", "hybrid"):
             p_hits = retriever.retrieve(
@@ -153,7 +151,7 @@ def generate_qrels(
             for h in p_hits + r_hits:
                 pooled_cids.add(h["chunk_id"])
 
-        # Always include canonical policy sections for this gold pair & core rules
+        # policy utama buat pasangan label ini wajib masuk
         pair_sec = PAIR_TO_SECTION.get((item["gold_sentiment"], item["gold_emotion"]))
         for sec in filter(None, [pair_sec, *CORE_POLICY_SECTIONS, "S008", "S018", "S025", "S026"]):
             if sec in policy_by_sec:

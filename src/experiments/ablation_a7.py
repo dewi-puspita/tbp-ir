@@ -1,13 +1,3 @@
-"""Ablation A7 (Anggota 1): 2-Level Token / Context Budget Comparison.
-
-Tests two context token budgets (default: 600 vs 1500 tokens) on validation.csv
-using the same HybridRetriever and base LLM, logging quality, p95 latency, and token cost.
-
-Usage:
-  python "fase 4/src/ablation_a7.py" --budgets 600 1500
-  python "fase 4/src/ablation_a7.py" --limit 5 --mock
-"""
-
 from __future__ import annotations
 
 import argparse

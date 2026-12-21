@@ -1,5 +1,3 @@
-"""Evaluate retrieval modes (dense, bm25, hybrid, hybrid_rerank) on Qrels using Recall@5/10, nDCG@10, MRR@10."""
-
 import argparse
 import json
 import math

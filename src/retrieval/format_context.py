@@ -1,5 +1,3 @@
-"""Step 13: Format retrieved policy rules & train examples into a token-budgeted LLM context."""
-
 import argparse
 import json
 from pathlib import Path
@@ -30,7 +28,7 @@ def _format_review_block(hit: dict[str, Any], idx: int) -> str:
     domain = hit.get("domain") or "Unknown"
     sent = hit.get("sentiment") or "Unknown"
     emo = hit.get("emotion") or "Unknown"
-    # Quote/indent review content to clearly separate untrusted review text from instructions
+    # pisahin isi ulasan biar gak kecampur sama instruksi
     safe_content = hit["content"].strip().replace("\n", " ")
     return (
         f"[EXAMPLE {idx}] doc_id={hit['document_id']} | domain={domain} | "
@@ -67,7 +65,7 @@ def build_retrieval_context(
             domain=domain,
             policy_version=policy_version,
         )
-        # Fallback if domain filter yields fewer than k_reviews
+        # fallback kalau filter domain hasilnya kurang dari k
         if domain and len(review_res["results"]) < k_reviews:
             fallback_res = retriever.retrieve(
                 query=query,
@@ -90,7 +88,6 @@ def build_retrieval_context(
         total_latency_ms = round(policy_res["latency_ms"] + review_res["latency_ms"], 2)
         reranker_status = review_res["reranker_status"]
     else:
-        # Mixed retrieval (e.g. Naive RAG B2)
         mixed = retriever.retrieve(
             query=query,
             mode=mode,

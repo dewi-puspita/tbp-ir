@@ -1,13 +1,3 @@
-"""Unified experiment runner for B0-B6 configurations and 3x repeatability runs.
-
-Examples:
-  # Dry-run / CPU verification using mock backend:
-  python src/experiments/run_experiment.py --config B0 --split test --limit 5 --mock
-
-  # Real GPU/Colab run for B1 across 3 repeatability seeds:
-  python src/experiments/run_experiment.py --config B1 --split test --seeds 42 123 456
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -201,7 +191,7 @@ def run_single_item(
         retrieved_context = RetrievalAdapter.format_context(hits)
         retrieved_ids = [h["chunk_id"] for h in hits]
     elif config_id in ("B4", "B5", "B6") and retriever is not None:
-        # B4 (Self-Corrective / Adaptive RAG) — juga diwarisi oleh B5 (LoRA) & B6 (Tool Calling)
+        # b4 dipakai juga buat b5 & b6
         ret = retrieve_with_retry(
             retriever=retriever,
             content=item["content"],

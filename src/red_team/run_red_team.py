@@ -1,14 +1,3 @@
-"""Unified Red-Team Runner (Fase 6 - Step 28):
-Runs all 20 cases in src/red_team/red_team_suite.json in:
-- --mode baseline  (Step 2: without guardrails)
-- --mode mitigated (Step 4: with guardrails enabled)
-or --mode both to generate the combined comparison report.
-
-Usage:
-  python src/red_team/run_red_team.py --mode baseline
-  python src/red_team/run_red_team.py --mode mitigated
-"""
-
 from __future__ import annotations
 
 import argparse

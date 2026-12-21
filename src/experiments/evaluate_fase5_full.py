@@ -1,15 +1,3 @@
-"""Complete Fase 5 Evaluation (Steps 22, 23, 24, 25, 26) for B0-B6 on test split.
-
-Generates:
-- output/experiments/classification_report_B0_B6.json & .csv (Step 22)
-- output/experiments/retrieval_per_config_B2_B6.json & .csv (Step 24)
-- output/experiments/abstention_uncertainty_report.json & .csv (Step 25)
-- output/experiments/comparison_B0_B6_full.json & .csv (Step 26)
-
-Usage:
-  python "fase 4/src/evaluate_fase5_full.py"
-"""
-
 from __future__ import annotations
 
 import argparse
@@ -185,14 +173,12 @@ def main() -> None:
             flat_row[f"f1_emo_{c}"] = emo_m["per_class"][c]["f1"]
         cls_flat_rows.append(flat_row)
 
-        # Step 24: Retrieval per config B2-B6
         ret_m = _eval_retrieval_ids(all_preds, qrels_by_q) if cfg_id in ("B2", "B3", "B4", "B5", "B6") else {
             "Recall@5": None, "Recall@10": None, "nDCG@10": None, "MRR@10": None
         }
         if cfg_id in ("B2", "B3", "B4", "B5", "B6"):
             ret_rows.append({"config_id": cfg_id, **ret_m})
 
-        # Step 25: Abstention & Uncertainty
         total_n = len(all_preds) or 1
         abstained_preds = [p for p in all_preds if p.get("abstain")]
         non_abstained = [p for p in all_preds if not p.get("abstain")]
@@ -242,7 +228,6 @@ def main() -> None:
         }
         abs_rows.append(abs_row)
 
-        # Step 26: Full Comparison B0-B6
         n_runs = len(run_scores)
         comp_rows.append(
             {

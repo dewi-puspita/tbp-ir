@@ -1,12 +1,3 @@
-"""Ablation A1 (Anggota 1): Fixed vs Heading-Aware vs Hierarchical Chunking.
-
-Evaluates all 3 chunking strategies on identical Qrels (section-level matching)
-and logs passage recall, nDCG@10, MRR@10, index size, and context length.
-
-Usage:
-  python "fase 4/src/ablation_a1.py"
-"""
-
 from __future__ import annotations
 
 import argparse

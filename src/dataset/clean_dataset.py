@@ -1,4 +1,3 @@
-# Data Cleaning
 from __future__ import annotations
 
 import argparse
@@ -25,9 +24,7 @@ MIN_CHAR_LENGTH = 3
 VALID_SHORT_TOKENS = {"gg", "ew", "ok", "0k"}
 NOISE_TEXT_EXACT = {"ᥬ᭄ ᥬ᭄"}
 
-# Resolusi manual untuk grup duplikat content yang memiliki konflik label.
-# Nilai tuple (Sentiment, Emotion) berarti dipertahankan 1 baris dengan label tersebut;
-# nilai None berarti seluruh baris untuk teks tersebut dihapus.
+# resolusi manual buat duplikat yang labelnya beda (None = hapus semua)
 CONFLICT_RESOLUTION_MAP: dict[str, tuple[str, str] | None] = {
     "nguras paketan": ("Negative", "Anger"),
     "Bagus tapi kurang lengkap": ("Neutral", "Neutral"),
@@ -131,10 +128,8 @@ def clean_dataset(
     df_raw = pd.read_csv(raw_path, sep=";", encoding="utf-8", on_bad_lines="warn")
     initial_rows = len(df_raw)
 
-    # 1. Periksa dan perbaiki pergeseran kolom (Unnamed: 3..11)
     df, unnamed_repair_logs = _repair_shifted_columns(df_raw)
 
-    # 2. Hapus baris dengan content kosong atau label Sentiment/Emotion kosong
     df["content"] = df["content"].fillna("").astype(str).str.strip()
     missing_label_mask = df["Sentiment"].isna() | df["Emotion"].isna()
     empty_content_mask = df["content"] == ""
@@ -149,7 +144,6 @@ def clean_dataset(
     )
     df = df.loc[~drop_missing_mask].copy()
 
-    # 3. Normalisasi penulisan label Sentiment & Emotion (whitespace + case)
     raw_sentiment_counts = df["Sentiment"].value_counts().to_dict()
     df["Sentiment"] = df["Sentiment"].astype(str).str.strip().str.title()
     df["Emotion"] = df["Emotion"].astype(str).str.strip().str.title()
@@ -165,11 +159,9 @@ def clean_dataset(
     )
     df = df.loc[~invalid_label_mask].copy()
 
-    # 4. Penanganan duplikat (exact duplicates & konflik label pada duplikat content)
     exact_dup_count = int(df.duplicated(subset=["content", "Sentiment", "Emotion"]).sum())
     df = df.drop_duplicates(subset=["content", "Sentiment", "Emotion"], keep="first").copy()
 
-    # Deteksi content yang sama tetapi memiliki kombinasi label berbeda
     label_nunique = df.groupby("content")[["Sentiment", "Emotion"]].transform("nunique")
     conflict_mask = (label_nunique["Sentiment"] > 1) | (label_nunique["Emotion"] > 1)
 
@@ -210,7 +202,6 @@ def clean_dataset(
     if resolved_rows:
         df = pd.concat([df, pd.DataFrame(resolved_rows)], ignore_index=True)
 
-    # 5. Penanganan anomali panjang/kualitas teks (< min_char_length, tanpa alfanumerik, atau noise simbol)
     is_whitelisted_short = df["content"].str.lower().isin(VALID_SHORT_TOKENS)
     short_mask = (df["content"].str.len() < min_char_length) & (~is_whitelisted_short)
     no_alnum_mask = ~df["content"].apply(_has_alphanumeric)
@@ -227,7 +218,6 @@ def clean_dataset(
     )
     df = df.loc[~text_anomaly_mask].copy()
 
-    # Reset index dan tambahkan ID unik yang stabil
     df = df.reset_index(drop=True)
     df.insert(0, "content_id", [f"C_{i + 1:05d}" for i in range(len(df))])
 
@@ -235,7 +225,6 @@ def clean_dataset(
         output_csv_path.parent.mkdir(parents=True, exist_ok=True)
         df.to_csv(output_csv_path, index=False, encoding="utf-8")
 
-    # Susun cleaning log
     pair_counts = (
         df.groupby(["Sentiment", "Emotion"])
         .size()

@@ -1,5 +1,3 @@
-"""Unified compact LLM backend (Transformers + optional LoRA adapter) and CPU Mock backend."""
-
 from __future__ import annotations
 
 import json
